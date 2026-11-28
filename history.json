@@ -83104,7 +83104,7 @@
         "floor": 1.21
     },
     "quotezero-machines": {
-        "floor": 0.0
+        "floor": 30.0
     },
     "quotezero-gsrsgrs": {
         "floor": 0.0
@@ -83158,7 +83158,7 @@
         "floor": 0.0
     },
     "coaster-hood": {
-        "floor": 0.0
+        "floor": 0.26
     },
     "dualtracktest": {
         "floor": 0.0
@@ -83303,5 +83303,125 @@
     },
     "the-haunted-by-outlaws": {
         "floor": 2.63e-05
+    },
+    "keytrons": {
+        "floor": 0.0
+    },
+    "bronco-653357860": {
+        "floor": 0.0007
+    },
+    "0x09bcf68b37d284a67b8b5aa87c0a5c88676652bb": {
+        "floor": 0.0
+    },
+    "ita-898547794": {
+        "floor": 0.0
+    },
+    "itia-456878840": {
+        "floor": 0.0
+    },
+    "hands-off-66875315": {
+        "floor": 0.000594
+    },
+    "petro-craniums-elemental-gods": {
+        "floor": 0.0
+    },
+    "111-waves": {
+        "floor": 0.0
+    },
+    "1-826134343": {
+        "floor": 0.0
+    },
+    "timothy-363645069": {
+        "floor": 0.000495
+    },
+    "3-661756917": {
+        "floor": 0.0
+    },
+    "voidmech": {
+        "floor": 0.000609
+    },
+    "2-393589523": {
+        "floor": 0.0
+    },
+    "robinhood-aether": {
+        "floor": 6.07e-06
+    },
+    "1-929601335": {
+        "floor": 0.0
+    },
+    "neon-arena-917954037": {
+        "floor": 0.0
+    },
+    "neurolatch": {
+        "floor": 0.0
+    },
+    "skeletoon": {
+        "floor": 4.25e-05
+    },
+    "robin-boys": {
+        "floor": 0.07
+    },
+    "feathered-uprising": {
+        "floor": 5.83e-05
+    },
+    "calm-celebration": {
+        "floor": 5.85e-05
+    },
+    "0x5fc7fc100ed0d8617d92fc43808210483ffe58ea": {
+        "floor": 0.0
+    },
+    "shogcats-robinhood": {
+        "floor": 0.0
+    },
+    "frenzz_1515": {
+        "floor": 0.005049
+    },
+    "unicorn-grand-prix-529335601": {
+        "floor": 0.0024
+    },
+    "0x92b23a10968657350eb4e4fd93e88aab5773c8f5": {
+        "floor": 0.0
+    },
+    "hood-goats-799318373": {
+        "floor": 0.0
+    },
+    "hood-goats-849502124": {
+        "floor": 0.0
+    },
+    "frenzz-599412450": {
+        "floor": 0.00297
+    },
+    "hood-goats": {
+        "floor": 0.0
+    },
+    "0xe04215d1516f93ffc62cf8afb69b18c1a0684772": {
+        "floor": 0.0
+    },
+    "vibe-vibers-682868344": {
+        "floor": 9.9e-05
+    },
+    "fomies-332290654": {
+        "floor": 0.0001287
+    },
+    "jokes-339422172": {
+        "floor": 0.0047
+    },
+    "bagsmutant": {
+        "floor": 5.94e-05
+    },
+    "green-planet-693981469": {
+        "floor": 0.07
+    },
+    "arakuni": {
+        "floor": 0.001
+    },
+    "vauithings": {
+        "floor": 0.156
+    },
+    "the-hooded-agents-238993643": {
+        "floor": 0.0
+    },
+    "get-back-novel": {
+        "floor": 0.0
     }
 }
