@@ -83104,7 +83104,7 @@
         "floor": 1.21
     },
     "quotezero-machines": {
-        "floor": 30.0
+        "floor": 1.0
     },
     "quotezero-gsrsgrs": {
         "floor": 0.0
@@ -83305,10 +83305,10 @@
         "floor": 2.63e-05
     },
     "keytrons": {
-        "floor": 0.0
+        "floor": 7.55e-05
     },
     "bronco-653357860": {
-        "floor": 0.0007
+        "floor": 0.0005
     },
     "0x09bcf68b37d284a67b8b5aa87c0a5c88676652bb": {
         "floor": 0.0
@@ -83320,7 +83320,7 @@
         "floor": 0.0
     },
     "hands-off-66875315": {
-        "floor": 0.000594
+        "floor": 0.000346
     },
     "petro-craniums-elemental-gods": {
         "floor": 0.0
@@ -83338,7 +83338,7 @@
         "floor": 0.0
     },
     "voidmech": {
-        "floor": 0.000609
+        "floor": 0.000426
     },
     "2-393589523": {
         "floor": 0.0
@@ -83356,13 +83356,13 @@
         "floor": 0.0
     },
     "skeletoon": {
-        "floor": 4.25e-05
+        "floor": 3.53e-05
     },
     "robin-boys": {
-        "floor": 0.07
+        "floor": 0.2
     },
     "feathered-uprising": {
-        "floor": 5.83e-05
+        "floor": 5.63e-05
     },
     "calm-celebration": {
         "floor": 5.85e-05
@@ -83423,5 +83423,68 @@
     },
     "get-back-novel": {
         "floor": 0.0
+    },
+    "0x2495ca37ce4d8b7c5f0afb1cd6f2418c42fc4ef6": {
+        "floor": 0.0
+    },
+    "pixel-brokers-139765839": {
+        "floor": 0.0
+    },
+    "rh-mutant-ape": {
+        "floor": 10.0
+    },
+    "ropecutter": {
+        "floor": 0.0
+    },
+    "pixel-brokers-627754493": {
+        "floor": 0.0
+    },
+    "cans-of-shit": {
+        "floor": 0.0
+    },
+    "outlaws-third-wave": {
+        "floor": 0.0
+    },
+    "limit-test-138988349": {
+        "floor": 0.0
+    },
+    "sacred-grove": {
+        "floor": 0.0
+    },
+    "jungle-tykes": {
+        "floor": 0.0
+    },
+    "gearvault-481820309": {
+        "floor": 0.0
+    },
+    "bo-rh": {
+        "floor": 0.25
+    },
+    "avian-aristocracy": {
+        "floor": 0.0
+    },
+    "rh-bang-apess": {
+        "floor": 0.0
+    },
+    "pixelverse-305536936": {
+        "floor": 3.663e-05
+    },
+    "uprimons-156385073": {
+        "floor": 0.0
+    },
+    "pickhash-117339500": {
+        "floor": 0.07
+    },
+    "uprimons-175187063": {
+        "floor": 0.0
+    },
+    "6d-252696140": {
+        "floor": 0.0
+    },
+    "cyber-jungle-183651341": {
+        "floor": 0.0
+    },
+    "ai-slop-713863032": {
+        "floor": 0.0009801
     }
 }
