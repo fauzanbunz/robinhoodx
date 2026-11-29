@@ -43588,7 +43588,7 @@
         "floor": 0.0
     },
     "robin-hollow": {
-        "floor": 0.13
+        "floor": 0.0002
     },
     "keytest": {
         "floor": 0.0
@@ -83491,13 +83491,13 @@
         "floor": 0.0
     },
     "linglong-901077859": {
-        "floor": 9.17e-05
+        "floor": 3.04e-05
     },
     "cbz-chest": {
-        "floor": 0.0
+        "floor": 1.9e-05
     },
     "panther-society": {
-        "floor": 0.0
+        "floor": 0.0005
     },
     "the-hooded-agents-809020055": {
         "floor": 0.0235
@@ -83612,5 +83612,137 @@
     },
     "the-manings": {
         "floor": 0.0137
+    },
+    "air-test-2": {
+        "floor": 0.0
+    },
+    "poneglyphs": {
+        "floor": 0.052
+    },
+    "woodland-days": {
+        "floor": 0.0
+    },
+    "hoodzombie": {
+        "floor": 0.0
+    },
+    "kitzyclubz": {
+        "floor": 0.0
+    },
+    "vaelorn-401569028": {
+        "floor": 0.0
+    },
+    "evhoramutant": {
+        "floor": 0.0
+    },
+    "echoramutant-3313092": {
+        "floor": 0.0
+    },
+    "echoramutant": {
+        "floor": 0.0
+    },
+    "digital-weapons-840276870": {
+        "floor": 0.0255
+    },
+    "hoodzombies": {
+        "floor": 1.0
+    },
+    "suited-cat-society": {
+        "floor": 4e-05
+    },
+    "onchain-chimps": {
+        "floor": 1e-06
+    },
+    "access0x1-credential-320197255": {
+        "floor": 0.0
+    },
+    "0x09278318cc84f505cbb9cdcebf238d6aa58c4716": {
+        "floor": 3e-05
+    },
+    "plumbers-303735048": {
+        "floor": 0.15
+    },
+    "0x898b8fdcaa07f4090bb571156126454460f1127f": {
+        "floor": 4.699e-05
+    },
+    "psych-apes": {
+        "floor": 0.78
+    },
+    "moai-crew-613702896": {
+        "floor": 2.88
+    },
+    "moai-crew": {
+        "floor": 0.0
+    },
+    "alone-onchain": {
+        "floor": 0.042
+    },
+    "0x1760833f3d490979da1faf61df03bc73a5058cee": {
+        "floor": 0.0
+    },
+    "fos-nft-86846851": {
+        "floor": 0.0
+    },
+    "wolfboss-285951228": {
+        "floor": 0.0
+    },
+    "0x2bc51801fe0dd2ad04f14d845c10c78242457af9": {
+        "floor": 0.0
+    },
+    "weirdcats-nft": {
+        "floor": 0.0
+    },
+    "0x970d1f856ff7f18912274b31c90890324163e4cb": {
+        "floor": 0.0
+    },
+    "hood-chimps": {
+        "floor": 0.0001
+    },
+    "genesis-captain": {
+        "floor": 8.91e-05
+    },
+    "cult-of-pepe-193778356": {
+        "floor": 0.03
+    },
+    "pixelpuddings-324822179": {
+        "floor": 0.0009899
+    },
+    "buz-quitos": {
+        "floor": 0.0
+    },
+    "rogue-society1": {
+        "floor": 0.0
+    },
+    "genesis-captains-18119722": {
+        "floor": 0.05
+    },
+    "tinker-473886910": {
+        "floor": 0.000121
+    },
+    "rogue-society": {
+        "floor": 0.0
+    },
+    "mountain-goat-bell": {
+        "floor": 0.0
+    },
+    "mountain-barn-deed": {
+        "floor": 0.0
+    },
+    "kismo-eclipse-522875393": {
+        "floor": 0.00594
+    },
+    "botinthehood": {
+        "floor": 9.9e-05
+    },
+    "dotgent": {
+        "floor": 9.9e-05
+    },
+    "cubits-831895427": {
+        "floor": 0.0053
+    },
+    "testibg": {
+        "floor": 0.0
+    },
+    "wolfie-cindy": {
+        "floor": 0.0
     }
 }
