@@ -83620,16 +83620,16 @@
         "floor": 0.052
     },
     "woodland-days": {
-        "floor": 0.0
+        "floor": 0.11
     },
     "hoodzombie": {
-        "floor": 0.0
+        "floor": 0.66
     },
     "kitzyclubz": {
         "floor": 0.0
     },
     "vaelorn-401569028": {
-        "floor": 0.0
+        "floor": 14.87
     },
     "evhoramutant": {
         "floor": 0.0
@@ -83647,10 +83647,10 @@
         "floor": 1.0
     },
     "suited-cat-society": {
-        "floor": 4e-05
+        "floor": 7.3e-05
     },
     "onchain-chimps": {
-        "floor": 1e-06
+        "floor": 1e-05
     },
     "access0x1-credential-320197255": {
         "floor": 0.0
@@ -83744,5 +83744,119 @@
     },
     "wolfie-cindy": {
         "floor": 0.0
+    },
+    "thornhoodz": {
+        "floor": 0.0
+    },
+    "rogue-by-do-kwon-194975421": {
+        "floor": 5e-05
+    },
+    "0xb40d25cab32525b26ad4de64074b850d2818eb16": {
+        "floor": 0.0
+    },
+    "rhsje-584256161": {
+        "floor": 0.0001
+    },
+    "0x2b91927d9dfde79f583712b67bfe03111d11cb68": {
+        "floor": 0.0
+    },
+    "bugz-mint-check-199139388": {
+        "floor": 0.0
+    },
+    "mm-kjk-collection": {
+        "floor": 0.055
+    },
+    "limited-edition-cash-grab": {
+        "floor": 0.011
+    },
+    "0x349528025a6460a53a201eb8e44d7188a1c9363b-41614528": {
+        "floor": 0.0
+    },
+    "0xc1e2c348a399bf4adc6116d585129a199bdd7b3b-628463195": {
+        "floor": 0.0
+    },
+    "0xa00102633e69f87a93339a24d7302f82641fd744": {
+        "floor": 0.0
+    },
+    "digital-weapon": {
+        "floor": 0.041
+    },
+    "limited-edition-pixel-hood-minis": {
+        "floor": 0.011
+    },
+    "spikewtf": {
+        "floor": 0.0
+    },
+    "0xab41ba486f45cfbd755bf4a4bccdfaf0aec3a3a7": {
+        "floor": 0.0
+    },
+    "8668-114325809": {
+        "floor": 0.0
+    },
+    "emma-ai-34735580": {
+        "floor": 0.000178
+    },
+    "0xbb16e87acbc8bc7ec5d46ad7def51ce3651e362f": {
+        "floor": 0.0
+    },
+    "dark-skull-259796231": {
+        "floor": 0.03
+    },
+    "echora-347548429": {
+        "floor": 0.0
+    },
+    "paws-at-you": {
+        "floor": 4.39e-05
+    },
+    "weird-cats-636340331": {
+        "floor": 0.0153
+    },
+    "asmau-yusuf": {
+        "floor": 0.0
+    },
+    "drooling-cats-53173422": {
+        "floor": 0.001579
+    },
+    "option-positions-937171201": {
+        "floor": 0.0
+    },
+    "0xc6f33bb4ecea62ed88d0c1da35c0b437d8e275c6": {
+        "floor": 0.0
+    },
+    "0xb31858cfa704de5822894602e1fc3b0d6c37bd3f": {
+        "floor": 0.0
+    },
+    "beavz": {
+        "floor": 0.000121
+    },
+    "spyke-786857645": {
+        "floor": 2e-05
+    },
+    "punkmitives-828641266": {
+        "floor": 0.01
+    },
+    "hood-family-861091934": {
+        "floor": 0.0
+    },
+    "wild-mutant-dogs": {
+        "floor": 0.001
+    },
+    "hood-family-221922471": {
+        "floor": 0.0
+    },
+    "gtav6cards": {
+        "floor": 0.0
+    },
+    "theossuary": {
+        "floor": 0.0
+    },
+    "rogue-by-do-kwon": {
+        "floor": 0.026
+    },
+    "club-outlaw": {
+        "floor": 8e-05
+    },
+    "echoramutants": {
+        "floor": 0.0001188
     }
 }
