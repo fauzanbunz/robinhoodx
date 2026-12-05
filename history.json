@@ -84763,13 +84763,13 @@
         "floor": 0.0
     },
     "fox-forge-": {
-        "floor": 0.0
+        "floor": 1.45e-05
     },
     "kitsusocietyrh": {
         "floor": 0.0
     },
     "luffy-straw-hat": {
-        "floor": 10.0
+        "floor": 0.01
     },
     "fox-forge-123": {
         "floor": 0.0
@@ -84781,16 +84781,16 @@
         "floor": 0.0
     },
     "citizens-by-disorderly": {
-        "floor": 0.000396
+        "floor": 0.0003921
     },
     "unassembled": {
-        "floor": 0.002
+        "floor": 0.0019
     },
     "-trumpverse": {
-        "floor": 0.0005
+        "floor": 0.0002
     },
     "nuki-753095234": {
-        "floor": 0.005148
+        "floor": 0.005097
     },
     "zeals": {
         "floor": 3.58e-05
@@ -84799,16 +84799,16 @@
         "floor": 0.0
     },
     "reind33r-320989471": {
-        "floor": 0.0163
+        "floor": 0.01612
     },
     "roostwagies": {
         "floor": 0.00023
     },
     "hoodweens": {
-        "floor": 9.9e-05
+        "floor": 9.801e-05
     },
     "skull-society-519026851": {
-        "floor": 9.504e-05
+        "floor": 9.409e-05
     },
     "synchronized-frequencies-630437438": {
         "floor": 0.0
@@ -84826,7 +84826,7 @@
         "floor": 0.0
     },
     "junks-hood": {
-        "floor": 0.0001188
+        "floor": 0.0001177
     },
     "future-sentinel-by-virtuals-35698966": {
         "floor": 0.0
@@ -84902,5 +84902,71 @@
     },
     "owltopia-limited-editions": {
         "floor": 4.97
+    },
+    "nukitheacidcat-nft-158090894": {
+        "floor": 0.01
+    },
+    "bugz-nft-884492390": {
+        "floor": 0.0085
+    },
+    "after-the-fall-483433039": {
+        "floor": 0.00297
+    },
+    "testde-584994571": {
+        "floor": 0.0
+    },
+    "tester211": {
+        "floor": 0.0
+    },
+    "gloty-318827445": {
+        "floor": 10.0
+    },
+    "oddheadz": {
+        "floor": 0.19
+    },
+    "miami-nights-445875121": {
+        "floor": 0.00099
+    },
+    "4o4o": {
+        "floor": 0.0
+    },
+    "minted-516049949": {
+        "floor": 0.1
+    },
+    "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+        "floor": 0.0
+    },
+    "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb": {
+        "floor": 0.0
+    },
+    "scorch-rh": {
+        "floor": 1.8e-05
+    },
+    "bitforge-vi-935628088": {
+        "floor": 0.0
+    },
+    "relayingrh": {
+        "floor": 0.0002
+    },
+    "hhfghg-835035732": {
+        "floor": 0.0
+    },
+    "relaying": {
+        "floor": 0.0
+    },
+    "baby-ape-outlaws": {
+        "floor": 0.000372
+    },
+    "manymenrh": {
+        "floor": 0.0
+    },
+    "viking-117532785": {
+        "floor": 0.0
+    },
+    "mythz-x-jpegz-nfts": {
+        "floor": 0.0003
+    },
+    "multiple-eye-nft": {
+        "floor": 0.0
     }
 }
