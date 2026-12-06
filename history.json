@@ -85093,7 +85093,7 @@
         "floor": 0.00198
     },
     "neon-maiden": {
-        "floor": 0.0
+        "floor": 0.97
     },
     "herd-rh": {
         "floor": 0.0
@@ -85105,13 +85105,13 @@
         "floor": 0.0
     },
     "monster-hood": {
-        "floor": 0.0
+        "floor": 0.0003
     },
     "chibi-realm-rh": {
-        "floor": 0.0
+        "floor": 0.002178
     },
     "insanity-779402633": {
-        "floor": 0.21
+        "floor": 0.15
     },
     "owvlyet": {
         "floor": 0.0
@@ -85120,13 +85120,13 @@
         "floor": 0.01
     },
     "stitchlings-rh": {
-        "floor": 0.003
+        "floor": 0.002
     },
     "gaze-418766896": {
-        "floor": 0.76
+        "floor": 0.71
     },
     "genesis-pulse-741862398": {
-        "floor": 0.99
+        "floor": 0.96
     },
     "hellish-primates": {
         "floor": 9.99
@@ -85135,7 +85135,7 @@
         "floor": 0.0
     },
     "hoodwale-748673705": {
-        "floor": 0.008217
+        "floor": 0.00821
     },
     "neon-apes-539261470": {
         "floor": 2.99
@@ -85147,7 +85147,7 @@
         "floor": 2.84
     },
     "knitfalo": {
-        "floor": 0.0
+        "floor": 0.99
     },
     "old-guard-126832241": {
         "floor": 0.03
@@ -85162,13 +85162,13 @@
         "floor": 0.0
     },
     "nnns-249909048": {
-        "floor": 0.09
+        "floor": 0.08
     },
     "venomous-541059183": {
         "floor": 0.46
     },
     "0-knowledge": {
-        "floor": 0.0
+        "floor": 0.02
     },
     "nyan-on-robinhood": {
         "floor": 0.0
@@ -85241,5 +85241,83 @@
     },
     "afterhours2": {
         "floor": 44.0
+    },
+    "onchain-pixel": {
+        "floor": 0.0
+    },
+    "mutan-dna": {
+        "floor": 0.0
+    },
+    "zero-kitties": {
+        "floor": 0.0
+    },
+    "5353-996001797": {
+        "floor": 0.0
+    },
+    "mintbench": {
+        "floor": 0.0
+    },
+    "chookie-farmland-771379202": {
+        "floor": 0.0
+    },
+    "coq-762229656": {
+        "floor": 0.0
+    },
+    "chook-659807909": {
+        "floor": 0.0
+    },
+    "psycho-hoods-nft": {
+        "floor": 0.000197
+    },
+    "hushkin-brokers": {
+        "floor": 0.00013
+    },
+    "yoodles-reborn-nft-887807196": {
+        "floor": 0.0032
+    },
+    "hooja-my-collection-nft-174273083": {
+        "floor": 0.013
+    },
+    "veecon-digest": {
+        "floor": 0.17
+    },
+    "toadz-385172007": {
+        "floor": 0.28
+    },
+    "moonlit-444826969": {
+        "floor": 1.88
+    },
+    "psychedelic-apes": {
+        "floor": 9.88
+    },
+    "sudden-lads": {
+        "floor": 9.84
+    },
+    "intersection-749305086": {
+        "floor": 0.38
+    },
+    "artificial-intelligence-707304703": {
+        "floor": 0.0008
+    },
+    "society-baby-apes": {
+        "floor": 7.46e-05
+    },
+    "junkyardbots": {
+        "floor": 0.74
+    },
+    "street-uprising": {
+        "floor": 1.95
+    },
+    "grain-runner": {
+        "floor": 8.98
+    },
+    "missy-807604435": {
+        "floor": 0.93
+    },
+    "po2": {
+        "floor": 0.03
+    },
+    "po-994966354": {
+        "floor": 0.0
     }
 }
