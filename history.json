@@ -85471,7 +85471,7 @@
         "floor": 0.1
     },
     "d-dr": {
-        "floor": 0.0007
+        "floor": 0.0005
     },
     "0x8801355297e60eaad824442bad9d7b68e75a46b7": {
         "floor": 0.0
@@ -85483,37 +85483,37 @@
         "floor": 0.0
     },
     "pepe-vibes-34301881": {
-        "floor": 0.0
+        "floor": 0.95
     },
     "cbz-season-pass": {
         "floor": 0.0
     },
     "dadgang": {
-        "floor": 10.0
+        "floor": 0.0
     },
     "morningmates": {
-        "floor": 0.46
+        "floor": 0.45
     },
     "neverflipped-test-mint": {
         "floor": 0.0
     },
     "marsh-outlaws": {
-        "floor": 0.43
+        "floor": 0.41
     },
     "tsukimi-guardians": {
-        "floor": 0.0
+        "floor": 9.9e-05
     },
     "nyan-in-the-hood": {
         "floor": 0.0
     },
     "guilty-ledger": {
-        "floor": 0.12
+        "floor": 0.09
     },
     "quantum-broker": {
         "floor": 0.0
     },
     "the-bleps-549949328": {
-        "floor": 0.0001
+        "floor": 9.8e-05
     },
     "pile-of-shit-498683431": {
         "floor": 0.0132
@@ -85613,5 +85613,89 @@
     },
     "mortal-pels-2218105": {
         "floor": 0.0
+    },
+    "vibe-coders-genesis": {
+        "floor": 0.0
+    },
+    "giwaup-386356046": {
+        "floor": 0.0102
+    },
+    "herd-by-forkd": {
+        "floor": 0.02654
+    },
+    "quantum-bitcoin-qubit": {
+        "floor": 0.0
+    },
+    "day-and-night-stars-foundation-christmas-cards": {
+        "floor": 0.0
+    },
+    "dark-agents-794204890": {
+        "floor": 0.9
+    },
+    "mad-test-2": {
+        "floor": 0.0
+    },
+    "ooo6o6": {
+        "floor": 0.0
+    },
+    "binder-624222538": {
+        "floor": 0.0
+    },
+    "hoodheist": {
+        "floor": 0.0
+    },
+    "war-frogs": {
+        "floor": 0.0
+    },
+    "money-machines": {
+        "floor": 9.72
+    },
+    "hoodffalo": {
+        "floor": 0.0
+    },
+    "-oseapunks": {
+        "floor": 0.0021
+    },
+    "bored-punk-pixels": {
+        "floor": 0.0
+    },
+    "frogpet": {
+        "floor": 9.84
+    },
+    "token-minds": {
+        "floor": 0.96
+    },
+    "outriders": {
+        "floor": 0.0
+    },
+    "cultural-pulse": {
+        "floor": 2.0
+    },
+    "bronco-739861695": {
+        "floor": 1.0
+    },
+    "miami-nights-42710415": {
+        "floor": 0.0
+    },
+    "testinggggg58": {
+        "floor": 0.69
+    },
+    "oseapunks-": {
+        "floor": 0.0
+    },
+    "the-shonen-saga": {
+        "floor": 0.0
+    },
+    "madtest": {
+        "floor": 0.0
+    },
+    "punks-438142982": {
+        "floor": 0.0
+    },
+    "womp-sailors": {
+        "floor": 0.000337
+    },
+    "mutant-baby-apes": {
+        "floor": 0.000198
     }
 }
