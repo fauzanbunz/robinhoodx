@@ -88480,7 +88480,7 @@
         "floor": 0.0
     },
     "pendu-666736150": {
-        "floor": 0.0
+        "floor": 0.005
     },
     "sumerians-869": {
         "floor": 0.0
@@ -88489,7 +88489,7 @@
         "floor": 0.0
     },
     "vampire-lair-211640272": {
-        "floor": 0.0
+        "floor": 0.002
     },
     "moon-mews": {
         "floor": 0.0
@@ -88540,6 +88540,75 @@
         "floor": 4.52
     },
     "ppond": {
+        "floor": 0.0
+    },
+    "zkcodex-nft-34598068": {
+        "floor": 0.0
+    },
+    "cinderbound-nft": {
+        "floor": 0.0
+    },
+    "dust-bunnies-": {
+        "floor": 0.0
+    },
+    "rh-timing-test-002-41348960": {
+        "floor": 8.17
+    },
+    "cinderbound": {
+        "floor": 0.0
+    },
+    "mat-226316314": {
+        "floor": 0.0
+    },
+    "rh-timing-test-100": {
+        "floor": 0.04
+    },
+    "crimson-ronin-rh": {
+        "floor": 4.61
+    },
+    "wandering-sages-165006132": {
+        "floor": 9.9e-05
+    },
+    "military-apes-949980751": {
+        "floor": 4.851e-05
+    },
+    "neverflippd": {
+        "floor": 0.0
+    },
+    "thine-kingdom": {
+        "floor": 0.01
+    },
+    "traditional-reindeer-knitlabs": {
+        "floor": 0.0
+    },
+    "traditional-reindeer-by-knit-labs-810051920": {
+        "floor": 0.0
+    },
+    "knit-test": {
+        "floor": 0.0
+    },
+    "traditional-reindeer-by-knit-labs-842371756": {
+        "floor": 0.0
+    },
+    "traditional-reindeer-by-knit-labs-49339398": {
+        "floor": 0.0
+    },
+    "knit-labs-test-311223614": {
+        "floor": 0.0
+    },
+    "robinhood-darkpunks": {
+        "floor": 6.8e-05
+    },
+    "fixxxxxxxxxxxxxx": {
+        "floor": 0.0
+    },
+    "traditional-reindeer-official": {
+        "floor": 0.0
+    },
+    "streamlab-test-122452088": {
+        "floor": 0.0
+    },
+    "traditional-reindeer-by-knit-labs-984415483": {
         "floor": 0.0
     }
 }
