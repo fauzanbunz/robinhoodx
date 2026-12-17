@@ -87946,10 +87946,10 @@
         "floor": 0.0
     },
     "pigeonhood-nft": {
-        "floor": 1.96
+        "floor": 0.0104
     },
     "arakuni-900000324": {
-        "floor": 2.49
+        "floor": 0.0045
     },
     "lost-signal-348604564": {
         "floor": 0.0
@@ -87961,7 +87961,7 @@
         "floor": 0.0
     },
     "paperplings": {
-        "floor": 0.0099
+        "floor": 0.0097
     },
     "punkhood-rh": {
         "floor": 0.0
@@ -87982,16 +87982,16 @@
         "floor": 0.0
     },
     "gang-money-vlub": {
-        "floor": 0.000153
+        "floor": 0.0001515
     },
     "fdg-651714619": {
         "floor": 0.0
     },
     "noodlefi-434213043": {
-        "floor": 0.0125
+        "floor": 0.0122
     },
     "robinhood-ordinals": {
-        "floor": 5.67
+        "floor": 4.81
     },
     "punkhood-611230998": {
         "floor": 0.0
@@ -88093,6 +88093,87 @@
         "floor": 0.0
     },
     "drop9-636402268": {
+        "floor": 0.0
+    },
+    "0xfd1df9caa3e02080f6590b098f5eabed5e831bf1": {
+        "floor": 0.0
+    },
+    "3nn53n": {
+        "floor": 0.0
+    },
+    "pandas-461191433": {
+        "floor": 0.0
+    },
+    "motes-13-32": {
+        "floor": 0.0275
+    },
+    "dog-punks-865965072": {
+        "floor": 0.0
+    },
+    "gremlinz-co": {
+        "floor": 0.0
+    },
+    "aislop-rh": {
+        "floor": 0.0
+    },
+    "0xab2f6688a64bcf8edd6b5c5fe92064ce5086dcbd": {
+        "floor": 0.0
+    },
+    "0x62212cc6767b95001aa2241399a8c9739a4c80e5": {
+        "floor": 0.0
+    },
+    "0xe99d00bc78e94f981be539ea17065ddb5d6c7389": {
+        "floor": 0.0
+    },
+    "0x5c76aa909ff137c53c4625b1f56197c32a22e53a": {
+        "floor": 0.0
+    },
+    "itia-14-13": {
+        "floor": 0.0221
+    },
+    "on-my-way-to-work-709223260": {
+        "floor": 0.0
+    },
+    "0x26bb902be8c49a6c0f0436a143077451da5fd096": {
+        "floor": 0.0
+    },
+    "test-faces-294536372": {
+        "floor": 0.0
+    },
+    "doom-rh": {
+        "floor": 10.0
+    },
+    "future-fees-checker-by-virtuals": {
+        "floor": 0.0
+    },
+    "barbarian-guys-": {
+        "floor": 1.32
+    },
+    "fragments-101221224": {
+        "floor": 0.0
+    },
+    "wooblz-492082130": {
+        "floor": 0.0
+    },
+    "og-persona": {
+        "floor": 0.0
+    },
+    "wooblz": {
+        "floor": 0.0
+    },
+    "shadowstitch": {
+        "floor": 4.15e-05
+    },
+    "thug-of-war": {
+        "floor": 0.059
+    },
+    "dinoverse-417220604": {
+        "floor": 6.97e-05
+    },
+    "bluxehood-375025713": {
+        "floor": 0.000988
+    },
+    "hoordinals": {
         "floor": 0.0
     }
 }
