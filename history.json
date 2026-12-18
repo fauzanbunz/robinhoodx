@@ -88837,10 +88837,10 @@
         "floor": 0.0
     },
     "perps-brokers": {
-        "floor": 0.000334
+        "floor": 0.000333
     },
     "queen-akali": {
-        "floor": 2.09
+        "floor": 1.25
     },
     "rh-fcfs-timing-test-010": {
         "floor": 0.0
@@ -88849,7 +88849,7 @@
         "floor": 0.0
     },
     "nylum-667915226": {
-        "floor": 0.0022
+        "floor": 0.0013
     },
     "pon-in-the-bag": {
         "floor": 0.04
@@ -88873,13 +88873,13 @@
         "floor": 0.0
     },
     "saru-series": {
-        "floor": 0.0
+        "floor": 0.0077
     },
     "guins-society-nft": {
-        "floor": 0.4
+        "floor": 0.13
     },
     "flip-banana": {
-        "floor": 0.0
+        "floor": 0.0055
     },
     "0xd42d998b5b53d2b94cca44ab5681d3d2084dd3fe": {
         "floor": 0.0
@@ -88912,7 +88912,7 @@
         "floor": 0.0
     },
     "cool-monkey-business": {
-        "floor": 4.07
+        "floor": 1.68
     },
     "0xfefa520f1d5f152d92bc186cd0bbefa4993d0e2f": {
         "floor": 0.0
@@ -88930,13 +88930,13 @@
         "floor": 0.0
     },
     "odyy-goat": {
-        "floor": 0.0
+        "floor": 0.6
     },
     "sunkfall-drifter": {
         "floor": 0.0
     },
     "mawborntcgg": {
-        "floor": 0.005
+        "floor": 0.003
     },
     "mawborntcg": {
         "floor": 0.0
@@ -88978,6 +88978,42 @@
         "floor": 0.0
     },
     "coffee-agents-646056727": {
+        "floor": 0.0
+    },
+    "pixel-momos": {
+        "floor": 0.0
+    },
+    "klayonft": {
+        "floor": 0.0
+    },
+    "test1215": {
+        "floor": 0.0
+    },
+    "abyss-evolution-1-1s": {
+        "floor": 0.0
+    },
+    "midnight-arcade-club-478657317": {
+        "floor": 7.49e-05
+    },
+    "neverflipped-345866098": {
+        "floor": 0.0039
+    },
+    "s0cial-m3dia": {
+        "floor": 0.000133
+    },
+    "pokehood-1": {
+        "floor": 0.0163
+    },
+    "manevia": {
+        "floor": 0.0088
+    },
+    "wizdomnft": {
+        "floor": 0.0
+    },
+    "glitchy-lads": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-011": {
         "floor": 0.0
     }
 }
