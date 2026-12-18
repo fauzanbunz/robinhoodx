@@ -88732,7 +88732,7 @@
         "floor": 0.0
     },
     "hoodcrowave": {
-        "floor": 0.0
+        "floor": 1.95
     },
     "0x90b6000000000000000000000000000000000000": {
         "floor": 0.0
@@ -88831,6 +88831,153 @@
         "floor": 0.0
     },
     "0xfbab75e2df0c3ffaa684937e5850c1ae7e8ad4b4": {
+        "floor": 0.0
+    },
+    "sidekick-cards-hood-edition": {
+        "floor": 0.0
+    },
+    "perps-brokers": {
+        "floor": 0.000334
+    },
+    "queen-akali": {
+        "floor": 2.09
+    },
+    "rh-fcfs-timing-test-010": {
+        "floor": 0.0
+    },
+    "0x64e7c58b91ff0473f9f024dac1ced1e3aeff552d": {
+        "floor": 0.0
+    },
+    "nylum-667915226": {
+        "floor": 0.0022
+    },
+    "pon-in-the-bag": {
+        "floor": 0.04
+    },
+    "first-colelction-345511420": {
+        "floor": 0.0
+    },
+    "a-bitcoin-story": {
+        "floor": 0.0
+    },
+    "primals-rh": {
+        "floor": 0.0082
+    },
+    "dumb-aliens-club-357844922": {
+        "floor": 11.0
+    },
+    "froth-fusd-trove": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-009": {
+        "floor": 0.0
+    },
+    "saru-series": {
+        "floor": 0.0
+    },
+    "guins-society-nft": {
+        "floor": 0.4
+    },
+    "flip-banana": {
+        "floor": 0.0
+    },
+    "0xd42d998b5b53d2b94cca44ab5681d3d2084dd3fe": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-008": {
+        "floor": 0.0
+    },
+    "momo-packs": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-007": {
+        "floor": 0.0
+    },
+    "pokenfthood": {
+        "floor": 0.0
+    },
+    "pokehood-352001045": {
+        "floor": 0.0
+    },
+    "ant-usd-options-819684987": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-006": {
+        "floor": 0.0
+    },
+    "chill-pills-252476207": {
+        "floor": 0.0056
+    },
+    "rh-fcfs-timing-test-005": {
+        "floor": 0.0
+    },
+    "cool-monkey-business": {
+        "floor": 4.07
+    },
+    "0xfefa520f1d5f152d92bc186cd0bbefa4993d0e2f": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-004": {
+        "floor": 0.0
+    },
+    "mixfits-mix-n-match-58395696": {
+        "floor": 0.00022
+    },
+    "sasa-566799569": {
+        "floor": 1.0
+    },
+    "rh-fcfs-timing-test-003": {
+        "floor": 0.0
+    },
+    "odyy-goat": {
+        "floor": 0.0
+    },
+    "sunkfall-drifter": {
+        "floor": 0.0
+    },
+    "mawborntcgg": {
+        "floor": 0.005
+    },
+    "mawborntcg": {
+        "floor": 0.0
+    },
+    "veiled-eyes": {
+        "floor": 0.01
+    },
+    "mylar-maniacs": {
+        "floor": 0.0
+    },
+    "mobs-v3-test": {
+        "floor": 0.002
+    },
+    "0xb9a8b64595628dfc07b3f129cb12ecca53efb9d7": {
+        "floor": 0.0
+    },
+    "hoodinals-589469869": {
+        "floor": 37.6
+    },
+    "chillpills-rh": {
+        "floor": 0.0047
+    },
+    "bnb-larvas-nft": {
+        "floor": 0.0
+    },
+    "dare-devils-859168703": {
+        "floor": 0.0
+    },
+    "christmas-fud": {
+        "floor": 0.0
+    },
+    "agents-463260840": {
+        "floor": 0.00013
+    },
+    "bot-testing-872371672": {
+        "floor": 0.0
+    },
+    "plank-stamps": {
+        "floor": 0.0
+    },
+    "coffee-agents-646056727": {
         "floor": 0.0
     }
 }
