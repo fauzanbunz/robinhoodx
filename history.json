@@ -88837,7 +88837,7 @@
         "floor": 0.0
     },
     "perps-brokers": {
-        "floor": 0.000333
+        "floor": 0.000334
     },
     "queen-akali": {
         "floor": 1.25
@@ -88993,13 +88993,13 @@
         "floor": 0.0
     },
     "midnight-arcade-club-478657317": {
-        "floor": 7.49e-05
+        "floor": 1e-05
     },
     "neverflipped-345866098": {
-        "floor": 0.0039
+        "floor": 0.0037
     },
     "s0cial-m3dia": {
-        "floor": 0.000133
+        "floor": 0.000128
     },
     "pokehood-1": {
         "floor": 0.0163
@@ -89011,9 +89011,30 @@
         "floor": 0.0
     },
     "glitchy-lads": {
-        "floor": 0.0
+        "floor": 0.002091
     },
     "rh-fcfs-timing-test-011": {
+        "floor": 0.0
+    },
+    "limited-edition-digital-humans": {
+        "floor": 0.0
+    },
+    "0x0f26d3cb04d7e549dc7fb30e44b13e3be242028a": {
+        "floor": 0.0
+    },
+    "opportunity-test-badges": {
+        "floor": 0.0
+    },
+    "saruseries": {
+        "floor": 0.0
+    },
+    "wilkies-one-of-one": {
+        "floor": 0.0
+    },
+    "the-citizens-": {
+        "floor": 0.0
+    },
+    "0xdc5c79ede2dd4dbeb1991d2c364b919e4d850e82": {
         "floor": 0.0
     }
 }
