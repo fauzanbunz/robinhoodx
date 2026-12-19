@@ -89092,7 +89092,7 @@
         "floor": 0.01
     },
     "fighter-girlfriend-punk": {
-        "floor": 0.08
+        "floor": 0.04
     },
     "rh012901": {
         "floor": 4.95
@@ -89116,25 +89116,25 @@
         "floor": 0.0168
     },
     "beansprouts-279880456": {
-        "floor": 0.005
+        "floor": 0.0
     },
     "voidcanvas-597036861": {
         "floor": 0.0
     },
     "chibirealm": {
-        "floor": 0.005
+        "floor": 0.0
     },
     "hinatahood": {
         "floor": 0.0
     },
     "innocents-test": {
-        "floor": 10.0
+        "floor": 0.0
     },
     "0xe2272fde0977c7921791ca10d0bb4f18ce06080c": {
         "floor": 0.0
     },
     "birds-house-of-hood": {
-        "floor": 0.04
+        "floor": 0.05
     },
     "cyberpugs-691821249": {
         "floor": 0.05
@@ -89173,7 +89173,7 @@
         "floor": 0.53
     },
     "womp-ducks": {
-        "floor": 0.0
+        "floor": 3.73
     },
     "0x5502c967648963da24e57285f45aef81d6e5683f": {
         "floor": 0.0
@@ -89218,15 +89218,51 @@
         "floor": 0.00099
     },
     "motes-genesis-987226686": {
-        "floor": 3.96
+        "floor": 0.156
     },
     "neverflipped-rh": {
         "floor": 0.0
     },
     "dustbunnies-rh": {
-        "floor": 0.0073
+        "floor": 0.0072
     },
     "testtesttesttesttesttest-521195711": {
         "floor": 0.0
+    },
+    "0xdd44796a7334fac01130da54eb436f840f40ec25-965115245": {
+        "floor": 0.0
+    },
+    "0x0807ed916d0636adde9e934a0ca59bbc1d9181c0": {
+        "floor": 0.0
+    },
+    "apelads-333640562": {
+        "floor": 0.98
+    },
+    "future-appubot-by-virtuals": {
+        "floor": 0.0
+    },
+    "fox-society": {
+        "floor": 0.0001287
+    },
+    "pixels-pudgy": {
+        "floor": 9.9e-05
+    },
+    "the-crow-society-609037733": {
+        "floor": 2.9e-05
+    },
+    "sherwood-pixels-196623300": {
+        "floor": 0.00013
+    },
+    "gb-animals": {
+        "floor": 2.336e-05
+    },
+    "hk-33510469": {
+        "floor": 0.0
+    },
+    "drowzy-apes-story": {
+        "floor": 0.0
+    },
+    "deadhoods": {
+        "floor": 5e-05
     }
 }
