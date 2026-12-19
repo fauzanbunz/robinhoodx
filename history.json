@@ -88876,7 +88876,7 @@
         "floor": 0.0077
     },
     "guins-society-nft": {
-        "floor": 0.13
+        "floor": 0.1
     },
     "flip-banana": {
         "floor": 0.0055
@@ -88999,7 +88999,7 @@
         "floor": 0.0037
     },
     "s0cial-m3dia": {
-        "floor": 0.000128
+        "floor": 0.000125
     },
     "pokehood-1": {
         "floor": 0.0163
@@ -89011,7 +89011,7 @@
         "floor": 0.0
     },
     "glitchy-lads": {
-        "floor": 0.002091
+        "floor": 0.001678
     },
     "rh-fcfs-timing-test-011": {
         "floor": 0.0
@@ -89023,7 +89023,7 @@
         "floor": 0.0
     },
     "opportunity-test-badges": {
-        "floor": 0.0
+        "floor": 1.0
     },
     "saruseries": {
         "floor": 0.0
@@ -89035,6 +89035,57 @@
         "floor": 0.0
     },
     "0xdc5c79ede2dd4dbeb1991d2c364b919e4d850e82": {
+        "floor": 0.0
+    },
+    "byte-born": {
+        "floor": 0.0
+    },
+    "robin-alpha-babies": {
+        "floor": 0.0
+    },
+    "roens-bin-names": {
+        "floor": 0.0
+    },
+    "tcnqoxo": {
+        "floor": 0.0
+    },
+    "hood-apes-731013055": {
+        "floor": 0.0001278
+    },
+    "bad-teeth-club-696256866": {
+        "floor": 0.0
+    },
+    "d-season-nft": {
+        "floor": 0.0
+    },
+    "0x20bc19bb84e0a044c27ab089be854205ca41b002": {
+        "floor": 0.0
+    },
+    "pixels-dips": {
+        "floor": 0.0001278
+    },
+    "blokki": {
+        "floor": 0.0
+    },
+    "junkies-holiday": {
+        "floor": 0.0
+    },
+    "hood-drakes-x-the-revengers-cross-over": {
+        "floor": 0.0
+    },
+    "hi-tech-hellbilly": {
+        "floor": 0.0
+    },
+    "crook-dragons": {
+        "floor": 1.65
+    },
+    "our-fucking-cuture": {
+        "floor": 0.0
+    },
+    "wetwhales": {
+        "floor": 0.0
+    },
+    "infinity-field-484117024": {
         "floor": 0.0
     }
 }
