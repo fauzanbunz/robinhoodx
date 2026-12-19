@@ -89026,7 +89026,7 @@
         "floor": 1.0
     },
     "saruseries": {
-        "floor": 0.0
+        "floor": 0.01
     },
     "wilkies-one-of-one": {
         "floor": 0.0
@@ -89038,10 +89038,10 @@
         "floor": 0.0
     },
     "byte-born": {
-        "floor": 0.0
+        "floor": 0.4
     },
     "robin-alpha-babies": {
-        "floor": 0.0
+        "floor": 1.49e-05
     },
     "roens-bin-names": {
         "floor": 0.0
@@ -89086,6 +89086,90 @@
         "floor": 0.0
     },
     "infinity-field-484117024": {
+        "floor": 0.0
+    },
+    "hyper-cyclical-ai-the-broken-clock": {
+        "floor": 0.01
+    },
+    "fighter-girlfriend-punk": {
+        "floor": 0.0
+    },
+    "rh012901": {
+        "floor": 0.0
+    },
+    "zkcodex-nft-deployer-226587109": {
+        "floor": 0.0
+    },
+    "humanslops": {
+        "floor": 0.0
+    },
+    "humanslop": {
+        "floor": 0.0
+    },
+    "serpent-static": {
+        "floor": 0.0
+    },
+    "talk-to-my-hand-nft": {
+        "floor": 0.0123
+    },
+    "abraxus-realm-battle-pass-510245494": {
+        "floor": 0.0168
+    },
+    "beansprouts-279880456": {
+        "floor": 0.0
+    },
+    "voidcanvas-597036861": {
+        "floor": 0.0
+    },
+    "chibirealm": {
+        "floor": 0.0
+    },
+    "hinatahood": {
+        "floor": 0.0
+    },
+    "innocents-test": {
+        "floor": 0.0
+    },
+    "0xe2272fde0977c7921791ca10d0bb4f18ce06080c": {
+        "floor": 0.0
+    },
+    "birds-house-of-hood": {
+        "floor": 0.46
+    },
+    "cyberpugs-691821249": {
+        "floor": 0.05
+    },
+    "cryptopodd": {
+        "floor": 0.0001268
+    },
+    "cyberpugs-175550763": {
+        "floor": 0.0
+    },
+    "rogue-syndicate-68609453": {
+        "floor": 0.0
+    },
+    "blokki-nft": {
+        "floor": 0.0
+    },
+    "blowfly-557783504": {
+        "floor": 0.05
+    },
+    "apex-heroes": {
+        "floor": 0.0
+    },
+    "xenon-397627173": {
+        "floor": 0.00495
+    },
+    "rh-aves": {
+        "floor": 0.0
+    },
+    "the-unbound-jadebound": {
+        "floor": 0.0
+    },
+    "chippies-54458192": {
+        "floor": 0.0198
+    },
+    "warlord-corp-robinhood": {
         "floor": 0.0
     }
 }
