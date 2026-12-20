@@ -89242,16 +89242,16 @@
         "floor": 0.0
     },
     "fox-society": {
-        "floor": 0.0001279
+        "floor": 0.000127
     },
     "pixels-pudgy": {
-        "floor": 9.89e-05
+        "floor": 9.87e-05
     },
     "the-crow-society-609037733": {
         "floor": 3e-06
     },
     "sherwood-pixels-196623300": {
-        "floor": 0.00013
+        "floor": 1e-05
     },
     "gb-animals": {
         "floor": 2.336e-05
@@ -89260,10 +89260,10 @@
         "floor": 0.0
     },
     "drowzy-apes-story": {
-        "floor": 5.8e-05
+        "floor": 5e-05
     },
     "deadhoods": {
-        "floor": 4e-05
+        "floor": 3e-05
     },
     "wibuu-259831923": {
         "floor": 0.0
@@ -89272,7 +89272,7 @@
         "floor": 0.0
     },
     "by-george-whom-christmas": {
-        "floor": 0.0
+        "floor": 0.04
     },
     "access0x1-coins-1155-894914817": {
         "floor": 0.0
@@ -89297,5 +89297,35 @@
     },
     "toxic-saints": {
         "floor": 0.0168
+    },
+    "sadsadas-673806884": {
+        "floor": 0.0
+    },
+    "0x9692e4a104bb4b38b97f4524261d7af804e3baad": {
+        "floor": 0.0
+    },
+    "bad-teeth-club-712347946": {
+        "floor": 0.0
+    },
+    "snowman-scenes": {
+        "floor": 0.0
+    },
+    "0xc113c168a3af1575bc3b92a9c179de7fde760f09": {
+        "floor": 0.0
+    },
+    "6464-87573064": {
+        "floor": 0.0
+    },
+    "the-citizens--": {
+        "floor": 0.0
+    },
+    "2027-groofters": {
+        "floor": 0.5
+    },
+    "0x9e3b3f86087350b6536a3f7b2423964266844a10": {
+        "floor": 0.0
+    },
+    "2027-by-xxx": {
+        "floor": 0.0
     }
 }
