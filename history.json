@@ -89341,7 +89341,7 @@
         "floor": 0.0082
     },
     "memepit-genesis-anon": {
-        "floor": 0.0
+        "floor": 0.0569
     },
     "wolfhoodsociety": {
         "floor": 0.0
@@ -89452,6 +89452,153 @@
         "floor": 0.03762
     },
     "0x95d322539c921e78d273c5a13ca5d04005418de9": {
+        "floor": 0.0
+    },
+    "bouige-fans": {
+        "floor": 0.0
+    },
+    "wall-street-489541218": {
+        "floor": 0.0
+    },
+    "wall-street-68816028": {
+        "floor": 0.0
+    },
+    "proof-of-history-punks-480648383": {
+        "floor": 0.0
+    },
+    "proof-of-history-punks": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-021": {
+        "floor": 0.0
+    },
+    "aerohood": {
+        "floor": 0.000985
+    },
+    "chippies-190059062": {
+        "floor": 0.0285
+    },
+    "cloned-pepes": {
+        "floor": 2.67
+    },
+    "mall-street": {
+        "floor": 0.000132
+    },
+    "verification-test-495401824": {
+        "floor": 0.0
+    },
+    "verification-test-patron-edition-761763517": {
+        "floor": 0.0
+    },
+    "rinnarinna": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-020": {
+        "floor": 0.0
+    },
+    "0x9c72769ca8d960a318dfaecb16b39cbe859a51d5": {
+        "floor": 0.17
+    },
+    "squeaky-squeakers": {
+        "floor": 0.0
+    },
+    "0x58e27fab45614844e31954cb09c061b69cb57002": {
+        "floor": 0.0
+    },
+    "patron-edition-573143998": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-019": {
+        "floor": 0.0
+    },
+    "susus-679829389": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-018": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-017": {
+        "floor": 0.0
+    },
+    "patron-edition-195437895": {
+        "floor": 0.0
+    },
+    "0x1fb08fde97135ff879c8f78490ba1c3819965cf5": {
+        "floor": 0.0
+    },
+    "huhhuh": {
+        "floor": 0.0
+    },
+    "grim-hoodie-club": {
+        "floor": 9.99e-05
+    },
+    "0x48ad77dc8f496d785dfb29b181f565a378fb08ca": {
+        "floor": 0.0
+    },
+    "ruhruh": {
+        "floor": 0.0
+    },
+    "olafs": {
+        "floor": 5e-05
+    },
+    "rh-fcfs-timing-test-016": {
+        "floor": 0.0
+    },
+    "anicet-by-hood-vandalz-598783251": {
+        "floor": 0.0436
+    },
+    "toxic-saints-207289159": {
+        "floor": 0.0005
+    },
+    "rh-fcfs-timing-test-015": {
+        "floor": 0.0
+    },
+    "species-collection-zip": {
+        "floor": 9e-05
+    },
+    "anicet-": {
+        "floor": 0.0355
+    },
+    "rh-fcfs-timing-test-014": {
+        "floor": 0.0
+    },
+    "rh-fcfs-timing-test-013": {
+        "floor": 0.0
+    },
+    "anicet---------": {
+        "floor": 0.0331
+    },
+    "b888b-pepe": {
+        "floor": 10.0
+    },
+    "rh-fcfs-timing-test-012": {
+        "floor": 0.0
+    },
+    "blokki-the-second-build": {
+        "floor": 0.0001278
+    },
+    "proof-of-history-punks-test-916344426": {
+        "floor": 0.0
+    },
+    "proof-of-history-punks-test-470721435": {
+        "floor": 0.0
+    },
+    "runestonemaxibiz": {
+        "floor": 0.0
+    },
+    "proof-of-history-punks-test": {
+        "floor": 0.0
+    },
+    "dust-bunnies-rh": {
+        "floor": 12.0
+    },
+    "the-ikuzo": {
+        "floor": 0.0
+    },
+    "anicet-by-hood-vandalz": {
+        "floor": 0.00099
+    },
+    "zns-badge-403604357": {
         "floor": 0.0
     }
 }
