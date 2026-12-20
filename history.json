@@ -89593,7 +89593,7 @@
         "floor": 12.0
     },
     "the-ikuzo": {
-        "floor": 0.00965
+        "floor": 0.00425
     },
     "anicet-by-hood-vandalz": {
         "floor": 0.00099
@@ -89608,13 +89608,13 @@
         "floor": 0.0
     },
     "anicet-492307865": {
-        "floor": 0.00792
+        "floor": 0.0002
     },
     "cyber-foxes-9409129": {
         "floor": 6.6e-05
     },
     "pterovault": {
-        "floor": 0.000199
+        "floor": 0.000198
     },
     "0xc820dba95f6a24b4839f4f805f67ab32b83f55c7": {
         "floor": 0.0
@@ -89638,7 +89638,7 @@
         "floor": 0.0
     },
     "blocky-animals-54086731": {
-        "floor": 8.78
+        "floor": 0.55
     },
     "arsen-826265026": {
         "floor": 0.0
@@ -89668,7 +89668,7 @@
         "floor": 0.0
     },
     "oracle2027": {
-        "floor": 0.05
+        "floor": 0.04
     },
     "memepit-986556277": {
         "floor": 0.0009603
@@ -89702,5 +89702,47 @@
     },
     "ayasa": {
         "floor": 0.2
+    },
+    "puff-penguin": {
+        "floor": 0.0
+    },
+    "otc-counter": {
+        "floor": 0.0
+    },
+    "wussy-fox": {
+        "floor": 0.0
+    },
+    "lil-thug": {
+        "floor": 0.0
+    },
+    "dlmm-token-174254075": {
+        "floor": 0.0
+    },
+    "myway-733309632": {
+        "floor": 0.0
+    },
+    "rebel-ants-the-sherwood-colony-206717750": {
+        "floor": 0.0073
+    },
+    "fizy-971028166": {
+        "floor": 0.0
+    },
+    "isaac-genesis": {
+        "floor": 0.0
+    },
+    "kak-projti": {
+        "floor": 0.0
+    },
+    "punk1420": {
+        "floor": 0.0
+    },
+    "punk1420wrongg": {
+        "floor": 0.0
+    },
+    "samurai-cats-816599855": {
+        "floor": 0.15
+    },
+    "polynium-dlmm-bins-608304077": {
+        "floor": 0.0
     }
 }
