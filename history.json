@@ -89638,7 +89638,7 @@
         "floor": 0.0
     },
     "blocky-animals-54086731": {
-        "floor": 0.55
+        "floor": 0.01
     },
     "arsen-826265026": {
         "floor": 0.0
@@ -89743,6 +89743,75 @@
         "floor": 0.15
     },
     "polynium-dlmm-bins-608304077": {
+        "floor": 0.0
+    },
+    "itia-nfts": {
+        "floor": 0.0565
+    },
+    "unstitched": {
+        "floor": 0.0
+    },
+    "xenonhood": {
+        "floor": 0.0
+    },
+    "fvmtvnr": {
+        "floor": 0.0
+    },
+    "pixel-soul-society-robinhood": {
+        "floor": 0.0
+    },
+    "20-isekai-worlds-door-no-1-tide-town": {
+        "floor": 0.05
+    },
+    "0x9b5b14ee203a70bb69178e1491ca376cd4a3ac03": {
+        "floor": 0.0
+    },
+    "0x6221f40f7d36f1aad1e90efde89adb622593fa21": {
+        "floor": 0.0
+    },
+    "ohibi-archers": {
+        "floor": 0.0
+    },
+    "baby-ape-outlaws-276333583": {
+        "floor": 1.19e-05
+    },
+    "0x811946effc549ec2e724a66622ed4e2ac1602c5e": {
+        "floor": 0.0
+    },
+    "anicet-by-hood-vandalz-701646545": {
+        "floor": 1e-05
+    },
+    "up-late-grid-test": {
+        "floor": 0.0
+    },
+    "hood-pixel-punks-849654101": {
+        "floor": 0.0
+    },
+    "senselap-48365888": {
+        "floor": 0.0
+    },
+    "pokehoodnft": {
+        "floor": 1.0
+    },
+    "chippies-965804645": {
+        "floor": 0.0
+    },
+    "glass-knights": {
+        "floor": 8e-05
+    },
+    "0xb00024930db61d950ea57c22de7f17bbf46bcc3a": {
+        "floor": 0.0
+    },
+    "grok-bot-846517434": {
+        "floor": 0.0
+    },
+    "kickbike": {
+        "floor": 0.0
+    },
+    "agents-md-71553053": {
+        "floor": 0.0
+    },
+    "mochitest": {
         "floor": 0.0
     }
 }
