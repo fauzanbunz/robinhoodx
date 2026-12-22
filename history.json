@@ -90349,7 +90349,7 @@
         "floor": 0.005
     },
     "merrygoatmas": {
-        "floor": 0.0
+        "floor": 0.0003899
     },
     "test759403": {
         "floor": 0.0
@@ -90358,13 +90358,13 @@
         "floor": 0.0
     },
     "noblime-wizard": {
-        "floor": 1.97
+        "floor": 0.04
     },
     "0x3b577493a970483e0f1304bbb107ce751405a34d": {
         "floor": 0.0
     },
     "santa-x-521225088": {
-        "floor": 0.005
+        "floor": 0.003999
     },
     "wraithnode-828950376": {
         "floor": 0.0
@@ -90373,7 +90373,7 @@
         "floor": 0.0
     },
     "toymobcity": {
-        "floor": 0.00037
+        "floor": 0.000197
     },
     "0x2b1b368c9234a6c16005fbf3f7b0f0b8d898fa58": {
         "floor": 0.0
@@ -90400,7 +90400,7 @@
         "floor": 0.0
     },
     "call-it-483224662": {
-        "floor": 4.99e-05
+        "floor": 0.0001
     },
     "hdn-123377002": {
         "floor": 0.0
@@ -90473,5 +90473,74 @@
     },
     "primalsrh-548918171": {
         "floor": 4.95
+    },
+    "izumi-gang": {
+        "floor": 0.0
+    },
+    "kingio": {
+        "floor": 0.0
+    },
+    "dog-scoop": {
+        "floor": 0.0
+    },
+    "aoni-club": {
+        "floor": 0.0
+    },
+    "agent-skeletons": {
+        "floor": 0.003
+    },
+    "serpix777": {
+        "floor": 0.48
+    },
+    "0x517fedb4d461661ae783c53a72401bdf05177ec4": {
+        "floor": 0.0
+    },
+    "gravebound-the-first-descent-nft": {
+        "floor": 0.88
+    },
+    "rqiud-hood": {
+        "floor": 0.0
+    },
+    "twr-v2_": {
+        "floor": 0.1
+    },
+    "shadow-cats-901139524": {
+        "floor": 0.01
+    },
+    "null-membership": {
+        "floor": 0.0
+    },
+    "novelnovel": {
+        "floor": 0.0
+    },
+    "chanchan-498333012": {
+        "floor": 0.0
+    },
+    "bearbear-130703046": {
+        "floor": 0.0
+    },
+    "unico": {
+        "floor": 0.0
+    },
+    "dumdum-352625810": {
+        "floor": 0.0
+    },
+    "robin-inscriptions": {
+        "floor": 0.0
+    },
+    "0x8fb9198ac66d39b5ea5c6d53a742d359a291dc68": {
+        "floor": 0.0
+    },
+    "robin-archers": {
+        "floor": 0.05
+    },
+    "merymery": {
+        "floor": 0.0
+    },
+    "schesche": {
+        "floor": 0.0
+    },
+    "robiowls": {
+        "floor": 0.0
     }
 }
