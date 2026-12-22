@@ -89989,10 +89989,10 @@
         "floor": 0.0115
     },
     "robinguyz": {
-        "floor": 0.4
+        "floor": 1.34e-05
     },
     "pixel-skull-rh": {
-        "floor": 0.2
+        "floor": 0.04
     },
     "splooja": {
         "floor": 0.0
@@ -90016,7 +90016,7 @@
         "floor": 0.004999
     },
     "just-banana-262771652": {
-        "floor": 8e-06
+        "floor": 7e-06
     },
     "base-nft-490613618": {
         "floor": 0.0
@@ -90110,5 +90110,74 @@
     },
     "hood-ape-society-464398949": {
         "floor": 0.016
+    },
+    "0x2f0371a104d1ca23dbf346f9e4b0625d191d7663": {
+        "floor": 0.0
+    },
+    "0x23bf0ee9a95461f30325a00e395c62c85fb43784": {
+        "floor": 0.0
+    },
+    "test-faces-219351648": {
+        "floor": 0.0
+    },
+    "lion-on-test-14": {
+        "floor": 0.0
+    },
+    "chaingreets-nft-422370870": {
+        "floor": 0.0
+    },
+    "lion-on-test-13": {
+        "floor": 0.0
+    },
+    "20-isekai-worlds-door-no-3-midnight-ingredient-kingdom": {
+        "floor": 0.0
+    },
+    "claysons-gift-boxes-830378270": {
+        "floor": 0.0
+    },
+    "claysons-gift-boxes": {
+        "floor": 0.0
+    },
+    "claysons-c1-5-37134014": {
+        "floor": 0.0
+    },
+    "claysons-c1-5": {
+        "floor": 0.0
+    },
+    "moonroll-rh": {
+        "floor": 2.92
+    },
+    "reindeer-post": {
+        "floor": 3e-05
+    },
+    "qe-221526525": {
+        "floor": 0.0
+    },
+    "0x61cae0b2b2b2a1f1d0f3e0c5b0a5b0d6f3e0e738": {
+        "floor": 0.0
+    },
+    "burnished-souls": {
+        "floor": 0.0
+    },
+    "0x8725259f07c79d36bc3d8d5fab756d6b1720c8b8": {
+        "floor": 0.0
+    },
+    "santa-x-vault": {
+        "floor": 0.0
+    },
+    "santa-x": {
+        "floor": 0.0
+    },
+    "sismad": {
+        "floor": 0.0
+    },
+    "madsbunny-new": {
+        "floor": 0.0
+    },
+    "mas-test-new-v": {
+        "floor": 0.0
+    },
+    "bloom-land": {
+        "floor": 0.0
     }
 }
