@@ -90475,7 +90475,7 @@
         "floor": 4.95
     },
     "izumi-gang": {
-        "floor": 0.0
+        "floor": 0.0001307
     },
     "kingio": {
         "floor": 0.0
@@ -90484,7 +90484,7 @@
         "floor": 0.0
     },
     "aoni-club": {
-        "floor": 0.0
+        "floor": 0.0001287
     },
     "agent-skeletons": {
         "floor": 0.003
@@ -90496,7 +90496,7 @@
         "floor": 0.0
     },
     "gravebound-the-first-descent-nft": {
-        "floor": 0.88
+        "floor": 2.88
     },
     "rqiud-hood": {
         "floor": 0.0
@@ -90541,6 +90541,99 @@
         "floor": 0.0
     },
     "robiowls": {
+        "floor": 0.0
+    },
+    "dune-world": {
+        "floor": 0.0
+    },
+    "mepe-nft-collection": {
+        "floor": 0.0
+    },
+    "the-rotten-dolls-76957307": {
+        "floor": 0.0
+    },
+    "limited-editon-pudgy-penguins": {
+        "floor": 0.0122
+    },
+    "hoodikubes-868765859": {
+        "floor": 10.0
+    },
+    "toxic-saints-285131759": {
+        "floor": 0.0
+    },
+    "limited-editon-crytopunks": {
+        "floor": 0.0121
+    },
+    "0x347fd5e0aa286deb0b0d28eb8164e5ab93b5ec1b": {
+        "floor": 0.0
+    },
+    "the-sanctified": {
+        "floor": 0.0198
+    },
+    "trenches-items": {
+        "floor": 0.0
+    },
+    "pitpackrh": {
+        "floor": 0.0
+    },
+    "watter-160833730": {
+        "floor": 0.0
+    },
+    "boinko": {
+        "floor": 0.0
+    },
+    "mmixrh": {
+        "floor": 0.121
+    },
+    "chaingreets-nft-448406646": {
+        "floor": 0.0
+    },
+    "hirsi": {
+        "floor": 0.0
+    },
+    "eskesk": {
+        "floor": 0.0
+    },
+    "ilgilg": {
+        "floor": 0.0
+    },
+    "kazkaz-351587040": {
+        "floor": 0.0
+    },
+    "motes-genesishq": {
+        "floor": 0.121
+    },
+    "cemcem": {
+        "floor": 0.0
+    },
+    "seesthrough": {
+        "floor": 0.0
+    },
+    "0xd8e5a33289a83a97cc90f988cf322cb3e5cfbea7-889390782": {
+        "floor": 0.0
+    },
+    "tonys-792420718": {
+        "floor": 0.0
+    },
+    "santaboo-845335245": {
+        "floor": 0.0
+    },
+    "cherk-144300443": {
+        "floor": 0.0
+    },
+    "other-kingdom-246865462": {
+        "floor": 0.0
+    },
+    "agent-punks-": {
+        "floor": 0.0
+    },
+    "6k6-749559068": {
+        "floor": 0.0
+    },
+    "max-469527562": {
+        "floor": 9876000000.0
+    },
+    "0x8c6041bf482d9e039c8bc60f7450f9fd1a12e3b5": {
         "floor": 0.0
     }
 }
