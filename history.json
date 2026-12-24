@@ -90793,7 +90793,7 @@
         "floor": 0.0
     },
     "hahaby": {
-        "floor": 0.0005
+        "floor": 0.008217
     },
     "a-fool-ape-868122366": {
         "floor": 0.0
@@ -90934,7 +90934,7 @@
         "floor": 0.0
     },
     "mintoo-testing": {
-        "floor": 4.98
+        "floor": 0.09
     },
     "cozy-dogs-171636130": {
         "floor": 0.0
@@ -90959,5 +90959,86 @@
     },
     "meerkat-rh": {
         "floor": 3.78
+    },
+    "telu-pixels-145630323": {
+        "floor": 0.0
+    },
+    "grubz-by-blowfly1": {
+        "floor": 0.0
+    },
+    "grubz-by-blowfly-973718337": {
+        "floor": 0.0087
+    },
+    "xomtwok": {
+        "floor": 0.0
+    },
+    "relic-folk": {
+        "floor": 0.0
+    },
+    "boredhoopz-895001717": {
+        "floor": 0.0
+    },
+    "wild-job": {
+        "floor": 6.0
+    },
+    "primordia-limited-editions": {
+        "floor": 0.045
+    },
+    "memepitdep": {
+        "floor": 0.037
+    },
+    "memepit-dep": {
+        "floor": 0.0
+    },
+    "mmix-mint": {
+        "floor": 0.0
+    },
+    "twintown-villa": {
+        "floor": 0.1
+    },
+    "mmix-22829046": {
+        "floor": 0.1
+    },
+    "0x8e0a06f89d0d06c8da99106771f81de7cb603431": {
+        "floor": 0.0
+    },
+    "waifus-fun": {
+        "floor": 0.0
+    },
+    "chiklins": {
+        "floor": 1.0
+    },
+    "telu-pixels": {
+        "floor": 0.0069
+    },
+    "chaingreets-nft-166409451": {
+        "floor": 0.0
+    },
+    "ornix": {
+        "floor": 0.0
+    },
+    "robihoods": {
+        "floor": 0.0
+    },
+    "0xa3571303d8ec312df0c57ca7eeb755590a5c95be": {
+        "floor": 0.0
+    },
+    "0x877ab5c8e4d9f750c92f777876400bd55464040d": {
+        "floor": 0.0
+    },
+    "this-is-not-a-person": {
+        "floor": 0.0
+    },
+    "bat-signal-827625769": {
+        "floor": 0.0
+    },
+    "sharks-691857943": {
+        "floor": 0.0
+    },
+    "pumpers-57795913": {
+        "floor": 0.0
+    },
+    "mooncat-827081094": {
+        "floor": 0.0523
     }
 }
