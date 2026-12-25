@@ -91447,7 +91447,7 @@
         "floor": 0.0
     },
     "love-is-528184132": {
-        "floor": 0.0
+        "floor": 5.0
     },
     "jacqueline-143790641": {
         "floor": 0.0
@@ -91471,7 +91471,7 @@
         "floor": 1.77
     },
     "redclaus-1": {
-        "floor": 0.0125
+        "floor": 0.019
     },
     "redclauss": {
         "floor": 0.0
@@ -91580,5 +91580,125 @@
     },
     "toxicsaints": {
         "floor": 0.0123
+    },
+    "amber-critters": {
+        "floor": 4.68
+    },
+    "nightshift-agents": {
+        "floor": 0.0
+    },
+    "this-is-for-bot-to-wasting-gas-this-is-for-bot-to-wasting-gas2": {
+        "floor": 10.0
+    },
+    "this-is-for-bot-to-wasting-gas": {
+        "floor": 0.03
+    },
+    "rxpunks-725168328": {
+        "floor": 0.004
+    },
+    "hoogs-26": {
+        "floor": 0.0
+    },
+    "overload-beta-testing-357886530": {
+        "floor": 0.0
+    },
+    "overload-beta-testing-410156776": {
+        "floor": 0.0
+    },
+    "emberfolk-rh": {
+        "floor": 0.0286
+    },
+    "infamous-682362105": {
+        "floor": 0.0001
+    },
+    "moolies-666834407": {
+        "floor": 0.0
+    },
+    "wefsesef": {
+        "floor": 0.0
+    },
+    "0x94ed294aa6998464ec8e5d23614cc1b850fbca8c": {
+        "floor": 0.0
+    },
+    "squaredrop": {
+        "floor": 0.0
+    },
+    "square-88714723": {
+        "floor": 0.0
+    },
+    "moolies-793487982": {
+        "floor": 0.0
+    },
+    "magic-mushies-99682580": {
+        "floor": 0.0001268
+    },
+    "spartans-986114444": {
+        "floor": 2.35
+    },
+    "ambarus": {
+        "floor": 0.0
+    },
+    "fluffybuds-sprout-267944694": {
+        "floor": 0.0
+    },
+    "cultured-cats-150208429": {
+        "floor": 0.000115
+    },
+    "nobodies-rh": {
+        "floor": 0.0001268
+    },
+    "neonft-536487372": {
+        "floor": 0.0
+    },
+    "robidinos": {
+        "floor": 0.0
+    },
+    "serpix-nft-994502505": {
+        "floor": 0.0037
+    },
+    "darthjav-creations": {
+        "floor": 0.0
+    },
+    "pixel-dead-air": {
+        "floor": 0.0
+    },
+    "sourceborne": {
+        "floor": 3.3e-05
+    },
+    "blox-brokers-nft-140705391": {
+        "floor": 9.88e-05
+    },
+    "fudsofficial-940443092": {
+        "floor": 0.0047
+    },
+    "the-unboundst-nft": {
+        "floor": 0.0048
+    },
+    "grimveil-rh": {
+        "floor": 0.004
+    },
+    "hoodlum-dawgs": {
+        "floor": 0.0
+    },
+    "personal-archives-685135032": {
+        "floor": 0.01
+    },
+    "vebit-super-vip-benefits-rh": {
+        "floor": 0.000969
+    },
+    "frog-498424132": {
+        "floor": 0.0
+    },
+    "test2234": {
+        "floor": 0.0
+    },
+    "street-boys-rh": {
+        "floor": 0.0
+    },
+    "santa-x-219165967": {
+        "floor": 0.005148
+    },
+    "santaboo-----": {
+        "floor": 15.08
     }
 }
