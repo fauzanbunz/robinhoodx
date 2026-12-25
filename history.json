@@ -91342,7 +91342,7 @@
         "floor": 0.0
     },
     "stonk-decoders-rh": {
-        "floor": 0.0
+        "floor": 2.77
     },
     "patchborn-269921645": {
         "floor": 0.0
@@ -91381,9 +91381,69 @@
         "floor": 0.0
     },
     "junkies-holiday-87389959": {
-        "floor": 1.0
+        "floor": 0.02
     },
     "kiwami-rh": {
+        "floor": 0.0
+    },
+    "celek-speed-test-052313": {
+        "floor": 0.0
+    },
+    "mmix-nft-drop7a": {
+        "floor": 0.155
+    },
+    "itia-nft-drop7": {
+        "floor": 0.155
+    },
+    "just-a-pencil": {
+        "floor": 0.0
+    },
+    "leadaura": {
+        "floor": 0.0
+    },
+    "rapjkch": {
+        "floor": 0.0
+    },
+    "the-midnight-ornaments-421152127": {
+        "floor": 0.0
+    },
+    "dojo-clan": {
+        "floor": 1.92
+    },
+    "blowfly-rh": {
+        "floor": 0.0
+    },
+    "gowaks-375536225": {
+        "floor": 0.0
+    },
+    "0xc89c2c17cbf26cc3fda2229d868e0b17eb88c328": {
+        "floor": 0.11
+    },
+    "morbies-rh": {
+        "floor": 3.77
+    },
+    "robibones": {
+        "floor": 0.0
+    },
+    "garu-holidays": {
+        "floor": 0.0
+    },
+    "robinbats-club-791282214": {
+        "floor": 0.0055
+    },
+    "ohibi-archers-581609592": {
+        "floor": 0.005445
+    },
+    "hoogs-": {
+        "floor": 0.0
+    },
+    "frogs-test-collection": {
+        "floor": 0.0
+    },
+    "0x3ca5ef9dd737bab4f26cd23e2224d2aa23d50a8e": {
+        "floor": 0.0
+    },
+    "unknown-garu": {
         "floor": 0.0
     }
 }
