@@ -91642,7 +91642,7 @@
         "floor": 0.0
     },
     "cultured-cats-150208429": {
-        "floor": 0.000115
+        "floor": 0.000113
     },
     "nobodies-rh": {
         "floor": 0.0001268
@@ -91693,12 +91693,36 @@
         "floor": 0.0
     },
     "street-boys-rh": {
-        "floor": 0.0
+        "floor": 0.21
     },
     "santa-x-219165967": {
         "floor": 0.005148
     },
     "santaboo-----": {
         "floor": 15.08
+    },
+    "hl-recheck-robinhood-1226": {
+        "floor": 0.0
+    },
+    "drugged-cult-cats-custom-culties": {
+        "floor": 0.0
+    },
+    "huny-82929714": {
+        "floor": 0.0
+    },
+    "winewine-260599755": {
+        "floor": 0.0
+    },
+    "club-77837799": {
+        "floor": 0.0
+    },
+    "pixel-feathers-rh": {
+        "floor": 0.0
+    },
+    "0x72d3accf1ccc9fed42bedfb0d3ee89afcb0be009": {
+        "floor": 0.0
+    },
+    "om-cat": {
+        "floor": 0.0
     }
 }
