@@ -91591,10 +91591,10 @@
         "floor": 10.0
     },
     "this-is-for-bot-to-wasting-gas": {
-        "floor": 0.03
+        "floor": 0.02
     },
     "rxpunks-725168328": {
-        "floor": 0.004
+        "floor": 0.00198
     },
     "hoogs-26": {
         "floor": 0.0
@@ -91606,7 +91606,7 @@
         "floor": 0.0
     },
     "emberfolk-rh": {
-        "floor": 0.0286
+        "floor": 0.0256
     },
     "infamous-682362105": {
         "floor": 0.0001
@@ -91642,7 +91642,7 @@
         "floor": 0.0
     },
     "cultured-cats-150208429": {
-        "floor": 0.000113
+        "floor": 0.00011
     },
     "nobodies-rh": {
         "floor": 0.0001268
@@ -91654,7 +91654,7 @@
         "floor": 0.0
     },
     "serpix-nft-994502505": {
-        "floor": 0.0037
+        "floor": 0.003663
     },
     "darthjav-creations": {
         "floor": 0.0
@@ -91663,7 +91663,7 @@
         "floor": 0.0
     },
     "sourceborne": {
-        "floor": 3.3e-05
+        "floor": 1.4e-05
     },
     "blox-brokers-nft-140705391": {
         "floor": 9.88e-05
@@ -91723,6 +91723,51 @@
         "floor": 0.0
     },
     "om-cat": {
+        "floor": 0.0
+    },
+    "nft-drop25": {
+        "floor": 0.0
+    },
+    "nft-drop24": {
+        "floor": 0.0
+    },
+    "nft-drop23": {
+        "floor": 0.0
+    },
+    "blk-1226": {
+        "floor": 0.0
+    },
+    "sentinel-open-edition-22223": {
+        "floor": 0.0
+    },
+    "sentinel-open-edition": {
+        "floor": 0.0
+    },
+    "observevaule": {
+        "floor": 0.0
+    },
+    "grimveil-genesi": {
+        "floor": 0.1
+    },
+    "9797-903105563": {
+        "floor": 0.0
+    },
+    "amfcalleddoom": {
+        "floor": 0.0
+    },
+    "lanworld-story-742803067": {
+        "floor": 0.0
+    },
+    "polynium-dlmm-bins-584963412": {
+        "floor": 0.0
+    },
+    "rugnarok-onchain-limited-edition-gifts": {
+        "floor": 0.0
+    },
+    "rugnarok-onchain-heroes": {
+        "floor": 0.0
+    },
+    "snac-kittens": {
         "floor": 0.0
     }
 }
