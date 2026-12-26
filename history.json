@@ -91726,7 +91726,7 @@
         "floor": 0.0
     },
     "nft-drop25": {
-        "floor": 0.0
+        "floor": 0.0168
     },
     "nft-drop24": {
         "floor": 0.0
@@ -91744,7 +91744,7 @@
         "floor": 0.0
     },
     "observevaule": {
-        "floor": 0.0
+        "floor": 0.01961
     },
     "grimveil-genesi": {
         "floor": 0.1
@@ -91768,6 +91768,114 @@
         "floor": 0.0
     },
     "snac-kittens": {
+        "floor": 0.0
+    },
+    "hoodfuji": {
+        "floor": 0.0
+    },
+    "0x6bc3578957003a5d4029543762a632d8fda54630": {
+        "floor": 0.0
+    },
+    "nft-drop36": {
+        "floor": 0.0112
+    },
+    "fangor-itamae": {
+        "floor": 0.0
+    },
+    "nft-drop35-262865688": {
+        "floor": 0.0055
+    },
+    "rqbxytx": {
+        "floor": 0.0
+    },
+    "oddorbit": {
+        "floor": 0.0
+    },
+    "silent-moments": {
+        "floor": 0.0
+    },
+    "0x888ffe7f4f31c41675e4ce9b9ec6cefb40056e2f": {
+        "floor": 0.0
+    },
+    "0x58bd8550aa00a87f6615bf344ef21166c360ede6": {
+        "floor": 0.1
+    },
+    "robster-king": {
+        "floor": 0.0
+    },
+    "nft-drop35": {
+        "floor": 0.0
+    },
+    "nft-drop34": {
+        "floor": 0.0
+    },
+    "nft-drop33": {
+        "floor": 0.0
+    },
+    "nft-drop32": {
+        "floor": 0.0
+    },
+    "hooddynasty": {
+        "floor": 0.21
+    },
+    "air-gate-lab": {
+        "floor": 0.0
+    },
+    "nft-drop30-932687126": {
+        "floor": 0.0
+    },
+    "hangar-test": {
+        "floor": 0.0
+    },
+    "trippy-santa-cyber-punk-chrome": {
+        "floor": 0.0
+    },
+    "air-vps-26": {
+        "floor": 0.0
+    },
+    "air-timing-26": {
+        "floor": 0.0
+    },
+    "20-isekai-worlds-door-no-4-drifting-space-station": {
+        "floor": 0.0
+    },
+    "homo-neanderthalis-the-last-king": {
+        "floor": 0.0
+    },
+    "boss-mode-452551446": {
+        "floor": 0.0
+    },
+    "rxbnjrr": {
+        "floor": 0.0
+    },
+    "vandalz-cto": {
+        "floor": 0.0
+    },
+    "nft-drop29-602284964": {
+        "floor": 0.0143
+    },
+    "nft-drop29": {
+        "floor": 0.0154
+    },
+    "nft-drop28-11981071": {
+        "floor": 0.0123
+    },
+    "monkey-syndicate": {
+        "floor": 0.0024
+    },
+    "nft-drop28": {
+        "floor": 0.0132
+    },
+    "nft-drop27-820526549": {
+        "floor": 0.0123
+    },
+    "nft-drop27": {
+        "floor": 0.0155
+    },
+    "nft-drop26-545835957": {
+        "floor": 0.0
+    },
+    "nft-drop26": {
         "floor": 0.0
     }
 }
