@@ -92218,13 +92218,13 @@
         "floor": 0.0
     },
     "fliqgg-320613918": {
-        "floor": 0.0
+        "floor": 2.5
     },
     "0xf8ea550795d5fb32af2f4acb5990454dca44f2af": {
         "floor": 0.0
     },
     "peel-street-apes": {
-        "floor": 0.0
+        "floor": 0.066
     },
     "mmix-rh": {
         "floor": 0.125
@@ -92236,7 +92236,7 @@
         "floor": 0.016
     },
     "dripverse-827015232": {
-        "floor": 0.1
+        "floor": 0.0011
     },
     "damiu": {
         "floor": 0.0
@@ -92333,5 +92333,104 @@
     },
     "20-isekai-door-6-detective-city": {
         "floor": 0.01
+    },
+    "nft-drop49": {
+        "floor": 0.0
+    },
+    "raimuancok": {
+        "floor": 0.0
+    },
+    "boredhoopz-378031661": {
+        "floor": 0.0111
+    },
+    "nvda-still-rendering": {
+        "floor": 0.0
+    },
+    "nvda-cathedral-of-compute": {
+        "floor": 0.0
+    },
+    "nvda-the-core-orchard": {
+        "floor": 0.0
+    },
+    "nvda-silicon-dunes": {
+        "floor": 0.0
+    },
+    "nvda-geode-moon": {
+        "floor": 0.0
+    },
+    "nvda-the-data-whale": {
+        "floor": 0.0
+    },
+    "fittgfyt": {
+        "floor": 0.0
+    },
+    "0x3f51efe3805572770dd7befde4e411101055427c": {
+        "floor": 0.0
+    },
+    "green-father-hood": {
+        "floor": 0.0
+    },
+    "frens-dnm-5217265": {
+        "floor": 10.0
+    },
+    "frens-dnm": {
+        "floor": 0.0
+    },
+    "greenfatherhood": {
+        "floor": 0.0
+    },
+    "nft-drop47": {
+        "floor": 0.0101
+    },
+    "bonobos-622032864": {
+        "floor": 0.0
+    },
+    "rxpunks-252767286": {
+        "floor": 0.0112
+    },
+    "genki-chan": {
+        "floor": 4.0
+    },
+    "yoodles-pets-581976042": {
+        "floor": 0.0122
+    },
+    "tested-76688378": {
+        "floor": 0.0
+    },
+    "grim-optimate": {
+        "floor": 1.39
+    },
+    "d-lo-pl": {
+        "floor": 0.0
+    },
+    "teste1": {
+        "floor": 0.0
+    },
+    "monkies-359252336": {
+        "floor": 0.2
+    },
+    "arrowheroes": {
+        "floor": 0.02
+    },
+    "mintforge-rh-test": {
+        "floor": 0.01
+    },
+    "bob-of-war": {
+        "floor": 3.89
+    },
+    "-527452032": {
+        "floor": 0.0112
+    },
+    "nmb-reference-media-test-v9": {
+        "floor": 0.0
+    },
+    "mintforge-live-test": {
+        "floor": 0.0
+    },
+    "0xa7b62d0cb59a847c4e82aeb0f1a9c789973452f6": {
+        "floor": 0.0
+    },
+    "valley-finds-nft": {
+        "floor": 25.0
     }
 }
