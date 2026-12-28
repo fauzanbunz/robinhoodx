@@ -92335,7 +92335,7 @@
         "floor": 0.01
     },
     "nft-drop49": {
-        "floor": 0.0
+        "floor": 1.0
     },
     "raimuancok": {
         "floor": 0.0
@@ -92398,7 +92398,7 @@
         "floor": 0.0
     },
     "grim-optimate": {
-        "floor": 1.39
+        "floor": 1.23
     },
     "d-lo-pl": {
         "floor": 0.0
@@ -92432,5 +92432,68 @@
     },
     "valley-finds-nft": {
         "floor": 25.0
+    },
+    "st-slerfs": {
+        "floor": 0.0
+    },
+    "mint5": {
+        "floor": 0.0
+    },
+    "a2a22": {
+        "floor": 0.0
+    },
+    "qsdddd": {
+        "floor": 0.0
+    },
+    "boredhoopz-51826254": {
+        "floor": 0.0111
+    },
+    "java-apes": {
+        "floor": 10.85
+    },
+    "flipbanana": {
+        "floor": 0.0
+    },
+    "sovereign-cats-society-486231480": {
+        "floor": 0.01
+    },
+    "ragnagods-nft": {
+        "floor": 0.0
+    },
+    "grim-optimate-nft": {
+        "floor": 0.39
+    },
+    "emberfolk-rh-239653833": {
+        "floor": 0.39
+    },
+    "inkgoons-645201549": {
+        "floor": 0.0
+    },
+    "undead-punks": {
+        "floor": 0.0
+    },
+    "nft-drop50": {
+        "floor": 0.1
+    },
+    "the-mandem-701644968": {
+        "floor": 0.0
+    },
+    "baby-dino-630971061": {
+        "floor": 0.00697
+    },
+    "ragnagods": {
+        "floor": 10.82
+    },
+    "agnts-md": {
+        "floor": 0.0
+    },
+    "pixels-ninja": {
+        "floor": 0.0
+    },
+    "pigletshq": {
+        "floor": 0.0
+    },
+    "pixelated-profiles-725003910": {
+        "floor": 0.0
     }
 }
