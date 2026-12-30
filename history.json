@@ -90931,7 +90931,7 @@
         "floor": 0.0055
     },
     "takaistreet-rh": {
-        "floor": 0.0
+        "floor": 0.01019
     },
     "mintoo-testing": {
         "floor": 0.09
@@ -93481,22 +93481,22 @@
         "floor": 0.0002
     },
     "24nftdrops": {
-        "floor": 0.0
+        "floor": 0.005488
     },
     "axolotl-245814336": {
-        "floor": 0.0015
+        "floor": 0.000998
     },
     "ovols-rh-959663617": {
-        "floor": 0.0
+        "floor": 5e-05
     },
     "23nftdrops": {
-        "floor": 0.0055
+        "floor": 0.00539
     },
     "the-shonen-saga-company": {
         "floor": 0.0
     },
     "22nftdrops": {
-        "floor": 0.005488
+        "floor": 0.005378
     },
     "squeak-world": {
         "floor": 0.0
@@ -93629,5 +93629,65 @@
     },
     "12nftdrops": {
         "floor": 0.0255
+    },
+    "feralz-rh": {
+        "floor": 0.0
+    },
+    "aquarium-rh": {
+        "floor": 0.0
+    },
+    "waveformrh": {
+        "floor": 15.46
+    },
+    "teste21-465448382": {
+        "floor": 0.09
+    },
+    "paw-dogs-789004915": {
+        "floor": 0.0
+    },
+    "baby-lads": {
+        "floor": 13.71
+    },
+    "the-oddz": {
+        "floor": 6.336e-05
+    },
+    "pulse-97434379": {
+        "floor": 0.0
+    },
+    "teste20-5907807": {
+        "floor": 0.09
+    },
+    "pixel-feathers-rh-667411045": {
+        "floor": 0.0052
+    },
+    "agent-minibots-672194474": {
+        "floor": 0.0
+    },
+    "teste19": {
+        "floor": 0.07
+    },
+    "air-first-lab": {
+        "floor": 0.0
+    },
+    "thnoakx": {
+        "floor": 0.0
+    },
+    "rh-cockettes": {
+        "floor": 0.08
+    },
+    "capricorn-165093010": {
+        "floor": 0.0
+    },
+    "air-pair-lab": {
+        "floor": 0.0
+    },
+    "0x283e3d446cc68bd1f23553c5797521f880f0ff3c": {
+        "floor": 0.0
+    },
+    "teabaggin": {
+        "floor": 0.0047
+    },
+    "25nftdrops": {
+        "floor": 0.0
     }
 }
