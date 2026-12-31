@@ -88789,7 +88789,7 @@
         "floor": 0.0
     },
     "world-characters": {
-        "floor": 0.0
+        "floor": 0.017
     },
     "world-products": {
         "floor": 0.0
@@ -93755,5 +93755,125 @@
     },
     "microfrens-hood": {
         "floor": 10.0
+    },
+    "0xffc22bd8c057552772e74f119ecb9387b444ed62": {
+        "floor": 0.0
+    },
+    "teste34": {
+        "floor": 0.0
+    },
+    "quackiezzz-732382536": {
+        "floor": 0.0
+    },
+    "neko-cafe": {
+        "floor": 15.48
+    },
+    "lanworld-story-686431645": {
+        "floor": 0.0
+    },
+    "cockettes-rh": {
+        "floor": 0.0924
+    },
+    "teste33-460233580": {
+        "floor": 0.09
+    },
+    "teste32": {
+        "floor": 0.1
+    },
+    "the-native-stack-273742770": {
+        "floor": 0.0
+    },
+    "teste31": {
+        "floor": 0.0
+    },
+    "0x3753c488170886052ead3afec9ec6db0fecb41f0": {
+        "floor": 0.0
+    },
+    "silenttheorynft": {
+        "floor": 0.0267
+    },
+    "rebel-ants-the-sherwood-colony-rh": {
+        "floor": 0.09
+    },
+    "teste30": {
+        "floor": 0.09
+    },
+    "rootleykink": {
+        "floor": 0.0556
+    },
+    "teste29": {
+        "floor": 9.89
+    },
+    "rootleyk-683886615": {
+        "floor": 0.0055
+    },
+    "toras-chan-generative-2027-45983230": {
+        "floor": 0.0055
+    },
+    "teste28": {
+        "floor": 0.0
+    },
+    "toras-146553710": {
+        "floor": 0.0057
+    },
+    "teste27": {
+        "floor": 0.09
+    },
+    "votxebf": {
+        "floor": 0.0
+    },
+    "worldcartoons": {
+        "floor": 0.0
+    },
+    "teste26-888930916": {
+        "floor": 0.0
+    },
+    "robinmon": {
+        "floor": 0.0
+    },
+    "keepitkrocco": {
+        "floor": 0.142
+    },
+    "31nftdrops": {
+        "floor": 0.143
+    },
+    "30nftdrops": {
+        "floor": 0.123
+    },
+    "29nftdrops": {
+        "floor": 0.123
+    },
+    "visor-syndicate-778315779": {
+        "floor": 0.0055
+    },
+    "ccmdzsl": {
+        "floor": 0.0
+    },
+    "visor-syndicate-501303914": {
+        "floor": 0.0
+    },
+    "ama_protocol": {
+        "floor": 0.125
+    },
+    "zkunnamed": {
+        "floor": 0.121
+    },
+    "28nftdrops": {
+        "floor": 0.0565
+    },
+    "27nftdrops": {
+        "floor": 0.0278
+    },
+    "sovereigncats27": {
+        "floor": 0.01852
+    },
+    "26nftdrops": {
+        "floor": 0.0576
+    },
+    "fka-ltd": {
+        "floor": 0.0
+    },
+    "weirdgett": {
+        "floor": 0.0
     }
 }
