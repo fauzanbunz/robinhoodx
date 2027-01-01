@@ -94087,7 +94087,7 @@
         "floor": 0.09
     },
     "teste14-390786801": {
-        "floor": 0.0
+        "floor": 0.1
     },
     "0x612165ef252155e85005bfa5643481fbdf23f433": {
         "floor": 0.0
@@ -94214,5 +94214,56 @@
     },
     "-109978237": {
         "floor": 0.113
+    },
+    "teste22-794501169": {
+        "floor": 0.0
+    },
+    "teste21-522127367": {
+        "floor": 0.0
+    },
+    "0xf05510200f0d145dc60959e014e38645c9eaf3f5": {
+        "floor": 0.0
+    },
+    "mint-bot-3": {
+        "floor": 0.1
+    },
+    "test-pieces-47641277": {
+        "floor": 0.0
+    },
+    "bot-test-983547482": {
+        "floor": 0.0
+    },
+    "teste20-957644068": {
+        "floor": 0.1
+    },
+    "the-lowtide-five": {
+        "floor": 0.1
+    },
+    "teste19-437338251": {
+        "floor": 0.0
+    },
+    "teste18-357531038": {
+        "floor": 0.1
+    },
+    "more-boxes": {
+        "floor": 0.0
+    },
+    "teste17-899511622": {
+        "floor": 0.1
+    },
+    "teste16-240837907": {
+        "floor": 0.1
+    },
+    "teste15-811287124": {
+        "floor": 0.1
+    },
+    "samurai-gang-eclipse-shogunate-634215647": {
+        "floor": 0.0
+    },
+    "samurai-gang-eclipse-shogunate": {
+        "floor": 0.0
+    },
+    "savage-club": {
+        "floor": 0.1
     }
 }
