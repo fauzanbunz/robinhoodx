@@ -94033,22 +94033,22 @@
         "floor": 0.0
     },
     "sleepless-stone": {
-        "floor": 0.0
+        "floor": 0.0001232
     },
     "power-of-muse-104389379": {
         "floor": 0.0
     },
     "power-of-muse-822779454": {
-        "floor": 0.0
+        "floor": 0.0007
     },
     "society-street-cats": {
-        "floor": 0.000199
+        "floor": 0.01
     },
     "33nftdrops": {
         "floor": 0.0
     },
     "new-years-mints": {
-        "floor": 0.000639
+        "floor": 0.000622
     },
     "bgkrprz": {
         "floor": 0.0
@@ -94085,5 +94085,134 @@
     },
     "teste9-228265543": {
         "floor": 0.09
+    },
+    "teste14-390786801": {
+        "floor": 0.0
+    },
+    "0x612165ef252155e85005bfa5643481fbdf23f433": {
+        "floor": 0.0
+    },
+    "plain-test-two-536367018": {
+        "floor": 0.0
+    },
+    "visor-syndicate-division-zero": {
+        "floor": 0.0
+    },
+    "pixel-puddings-464187989": {
+        "floor": 0.0
+    },
+    "-32323652": {
+        "floor": 0.0088
+    },
+    "teste13-727074171": {
+        "floor": 0.1
+    },
+    "recall-bunnies": {
+        "floor": 121.0
+    },
+    "freho": {
+        "floor": 0.0
+    },
+    "teste13-821729377": {
+        "floor": 9.9
+    },
+    "-718048565": {
+        "floor": 0.0545
+    },
+    "gomchi-682979300": {
+        "floor": 0.0
+    },
+    "plain-test-two-packs": {
+        "floor": 0.0
+    },
+    "plain-test-two": {
+        "floor": 0.0
+    },
+    "-793924422": {
+        "floor": 0.0165
+    },
+    "mask-of-society-hood": {
+        "floor": 0.0014
+    },
+    "gomchi": {
+        "floor": 0.0
+    },
+    "hootly-official": {
+        "floor": 0.0
+    },
+    "0x7b0c31b190e7eb48fba6b0aaadbc87571b468074": {
+        "floor": 0.0
+    },
+    "the-5th-companion-by-wfit-251422873": {
+        "floor": 0.0175
+    },
+    "power-of-muse-184995162": {
+        "floor": 0.0
+    },
+    "ssv-285083579": {
+        "floor": 0.0
+    },
+    "sphericals-snowday": {
+        "floor": 0.0
+    },
+    "broodzrh-902494247": {
+        "floor": 0.002277
+    },
+    "sovereign-cats-society-rh": {
+        "floor": 0.0567
+    },
+    "sovereign-cats-society-877344504": {
+        "floor": 0.0521
+    },
+    "-467286894": {
+        "floor": 0.0324
+    },
+    "glitch-epiphany": {
+        "floor": 0.0
+    },
+    "sealedgenesisanon": {
+        "floor": 0.0312
+    },
+    "0xa5d42bf7a453fedcf3e343065b5e51c16b97ecb7": {
+        "floor": 0.0
+    },
+    "37nftdrops": {
+        "floor": 0.0378
+    },
+    "-1099782372": {
+        "floor": 0.0325
+    },
+    "36nftdrops": {
+        "floor": 0.112
+    },
+    "-109978231": {
+        "floor": 0.121
+    },
+    "34nftdrops-129518619": {
+        "floor": 0.115
+    },
+    "plain-test-packs": {
+        "floor": 0.1
+    },
+    "plain-test-124972048": {
+        "floor": 0.0
+    },
+    "emberfolk-nft": {
+        "floor": 0.0
+    },
+    "-1099782371": {
+        "floor": 0.114
+    },
+    "34nftdrops": {
+        "floor": 0.112
+    },
+    "winter-mask": {
+        "floor": 6.12e-05
+    },
+    "sleepless-stone1": {
+        "floor": 0.0
+    },
+    "-109978237": {
+        "floor": 0.113
     }
 }
