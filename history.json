@@ -93877,13 +93877,13 @@
         "floor": 0.0
     },
     "skeletal-ape-society-427991639": {
-        "floor": 0.0
+        "floor": 0.0053
     },
     "hood-dna": {
         "floor": 0.0
     },
     "teste39": {
-        "floor": 0.08
+        "floor": 0.04
     },
     "skeletal-ape": {
         "floor": 0.0062
@@ -93895,7 +93895,7 @@
         "floor": 0.0
     },
     "santaa-999": {
-        "floor": 0.0
+        "floor": 0.1
     },
     "teste37": {
         "floor": 0.0
@@ -93958,7 +93958,7 @@
         "floor": 0.00018
     },
     "block-rise": {
-        "floor": 0.0
+        "floor": 0.00058
     },
     "the-5th-companion-by-wfit": {
         "floor": 0.0
@@ -93968,5 +93968,65 @@
     },
     "the-native-stack-----": {
         "floor": 0.0075
+    },
+    "teste8-471430167": {
+        "floor": 0.0
+    },
+    "2027-547149984": {
+        "floor": 0.09
+    },
+    "mutant-bats": {
+        "floor": 0.0
+    },
+    "2027-566460010": {
+        "floor": 0.0
+    },
+    "nasty-sphynx-293813951": {
+        "floor": 0.0052
+    },
+    "rhcets": {
+        "floor": 0.0
+    },
+    "teste7-117989662": {
+        "floor": 9.88
+    },
+    "teste6-465442273": {
+        "floor": 0.09
+    },
+    "teste5-404638570": {
+        "floor": 0.09
+    },
+    "teste4-338229002": {
+        "floor": 9.89
+    },
+    "the-mandate-544443711": {
+        "floor": 0.0
+    },
+    "teste3-630834097": {
+        "floor": 0.09
+    },
+    "0x5b0a82049ce62e39278728e14ff2b41ac9d3d10a": {
+        "floor": 0.0
+    },
+    "unstitchedrh": {
+        "floor": 0.0001
+    },
+    "felixverse": {
+        "floor": 0.0
+    },
+    "testhood-dnaffff": {
+        "floor": 0.0
+    },
+    "teste2-781850282": {
+        "floor": 0.09
+    },
+    "teste1-374257198": {
+        "floor": 0.09
+    },
+    "teste40": {
+        "floor": 0.01
+    },
+    "test-hood-dna": {
+        "floor": 0.0
     }
 }
