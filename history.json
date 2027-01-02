@@ -94108,7 +94108,7 @@
         "floor": 0.1
     },
     "recall-bunnies": {
-        "floor": 121.0
+        "floor": 0.003
     },
     "freho": {
         "floor": 0.0
@@ -94265,5 +94265,59 @@
     },
     "savage-club": {
         "floor": 0.1
+    },
+    "pocket-dragons-nft-797058624": {
+        "floor": 0.07
+    },
+    "many-eyed-mushrooms": {
+        "floor": 0.0
+    },
+    "yoodles-pets-rh": {
+        "floor": 0.08
+    },
+    "claysons-sent-to-hell": {
+        "floor": 0.0
+    },
+    "claysons-down-the-lake-812742886": {
+        "floor": 0.0
+    },
+    "sorry-about-your-face-nft-794030167": {
+        "floor": 2e-06
+    },
+    "the-skull-punks-rh": {
+        "floor": 6.272e-05
+    },
+    "claysons-down-the-lake": {
+        "floor": 0.0
+    },
+    "public-domain-1931-sherwood": {
+        "floor": 0.0
+    },
+    "circle-apes-rh": {
+        "floor": 0.0
+    },
+    "public-domain-1931-hood": {
+        "floor": 0.0
+    },
+    "hooja-v2-446884829": {
+        "floor": 0.0
+    },
+    "flip-banana-rh": {
+        "floor": 0.0
+    },
+    "the-meow-co-v2": {
+        "floor": 0.003
+    },
+    "emberflolk-rh": {
+        "floor": 0.0
+    },
+    "the-skull-punks-nft": {
+        "floor": 0.0
+    },
+    "teste24-233698457": {
+        "floor": 0.1
+    },
+    "teste23-103204077": {
+        "floor": 0.0
     }
 }
