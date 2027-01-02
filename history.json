@@ -94330,7 +94330,7 @@
         "floor": 0.0
     },
     "hoonker": {
-        "floor": 0.0
+        "floor": 0.003
     },
     "0x1f09a44667426dbbe03520473a9ab07adf9f4724": {
         "floor": 0.0
@@ -94399,6 +94399,105 @@
         "floor": 0.0
     },
     "public-domain-1931-feather": {
+        "floor": 0.0
+    },
+    "drop99999": {
+        "floor": 0.0
+    },
+    "my-anime-girl-54957121": {
+        "floor": 10.0
+    },
+    "adam-legend": {
+        "floor": 0.0
+    },
+    "0xb800b6c72ded6c7c87f38a880a6794afbec81134": {
+        "floor": 0.0
+    },
+    "voidfang": {
+        "floor": 0.0
+    },
+    "mountain-barn-deed-nft-633396186": {
+        "floor": 0.1
+    },
+    "uglycat-rh": {
+        "floor": 0.1
+    },
+    "itia-genesis-rh": {
+        "floor": 0.0
+    },
+    "mint-bot-5": {
+        "floor": 94.36
+    },
+    "the-primals": {
+        "floor": 0.01
+    },
+    "node-wraiths": {
+        "floor": 0.002
+    },
+    "velvet-rebellion-": {
+        "floor": 0.0127
+    },
+    "vaultlings-rh-342940352": {
+        "floor": 0.0
+    },
+    "big-potato-nfts": {
+        "floor": 0.0
+    },
+    "missing-rh": {
+        "floor": 0.0
+    },
+    "parity-usdg-positions": {
+        "floor": 0.0
+    },
+    "strayshood": {
+        "floor": 0.0
+    },
+    "stonzi-the-cats": {
+        "floor": 0.03
+    },
+    "stupid-sharks": {
+        "floor": 0.03
+    },
+    "robinmonhood-club": {
+        "floor": 0.1
+    },
+    "0x37dc6aa8d97ca632603e05240518b82e31f4d0d1-615050100": {
+        "floor": 0.0
+    },
+    "cryptob3nz-hood": {
+        "floor": 0.0
+    },
+    "mint-bot-4": {
+        "floor": 0.1
+    },
+    "mcladyhood-club": {
+        "floor": 0.1
+    },
+    "rockpunks-nft": {
+        "floor": 0.0
+    },
+    "the-pupkins": {
+        "floor": 0.0
+    },
+    "candy-punks": {
+        "floor": 0.0025
+    },
+    "velvet-rebellion-by-kennetoshi": {
+        "floor": 0.0
+    },
+    "society-street-rh": {
+        "floor": 0.0
+    },
+    "mask-hood-11198900": {
+        "floor": 0.0
+    },
+    "test-4-217999294": {
+        "floor": 0.0
+    },
+    "time-capsules-807494459": {
+        "floor": 0.0
+    },
+    "coworkers-by-timso": {
         "floor": 0.0
     }
 }
